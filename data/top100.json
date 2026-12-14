@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T02:29:54.891Z",
+ "generated": "2026-12-14T02:17:05.030Z",
  "source": "Zoho CRM — Deals, open stages only",
  "universe": {
   "total": 4597,
@@ -118,7 +118,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 10,
+   "daysSinceActivity": 11,
    "lastActivity": "2026-12-02T13:23:36-06:00",
    "created": "2026-07-24T09:36:00-05:00",
    "phone": null,
@@ -131,8 +131,8 @@
    },
    "notes": null,
    "nextSteps": null,
-   "score": 77,
-   "weighted": 76.5,
+   "score": 76,
+   "weighted": 76.4,
    "tier": "Gold",
    "grade": "B+",
    "expected": 9045,
@@ -165,8 +165,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 88,
-     "points": 10.5,
+     "pct": 86,
+     "points": 10.4,
      "max": 12,
      "pending": false
     },
@@ -217,7 +217,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T10:40:25-06:00",
    "created": "2026-06-17T09:17:00-05:00",
    "phone": null,
@@ -231,7 +231,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 76,
-   "weighted": 76.2,
+   "weighted": 76.1,
    "tier": "Gold",
    "grade": "B+",
    "expected": 9045,
@@ -264,8 +264,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -298,105 +298,6 @@
   },
   {
    "rank": 3,
-   "prevRank": 3,
-   "id": "1843523000074650117",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000074650117",
-   "account": "Panther Service Group",
-   "contact": null,
-   "title": null,
-   "owner": "Timothy Pinsel",
-   "ae": "Tim Pinsel",
-   "bdr": null,
-   "stage": "Pending Revenue",
-   "industry": "Private Equity",
-   "source": "Inbound Call",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 75,
-   "daysSinceActivity": 1,
-   "lastActivity": "2026-12-11T17:47:34-06:00",
-   "created": "2026-09-28T11:39:00-05:00",
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": true
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 73,
-   "weighted": 72.6,
-   "tier": "Gold",
-   "grade": "B+",
-   "expected": 8679,
-   "engagementSignals": 5,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 95,
-     "points": 17.1,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 71,
-     "points": 10,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 99,
-     "points": 11.8,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 40,
-     "points": 5.6,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 91,
-     "points": 9.1,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 4,
    "prevRank": 4,
    "id": "1843523000067191390",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000067191390",
@@ -415,7 +316,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 26,
+   "daysSinceActivity": 27,
    "lastActivity": "2026-11-16T09:04:46-06:00",
    "created": "2026-06-23T07:24:00-05:00",
    "phone": null,
@@ -429,7 +330,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 72,
-   "weighted": 72.5,
+   "weighted": 72.4,
    "tier": "Gold",
    "grade": "B+",
    "expected": 9045,
@@ -462,8 +363,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 71,
-     "points": 8.5,
+     "pct": 70,
+     "points": 8.4,
      "max": 12,
      "pending": false
     },
@@ -495,6 +396,105 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
+   "rank": 4,
+   "prevRank": 3,
+   "id": "1843523000074650117",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000074650117",
+   "account": "Panther Service Group",
+   "contact": null,
+   "title": null,
+   "owner": "Timothy Pinsel",
+   "ae": "Tim Pinsel",
+   "bdr": null,
+   "stage": "Pending Revenue",
+   "industry": "Private Equity",
+   "source": "Inbound Call",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 75,
+   "daysSinceActivity": 2,
+   "lastActivity": "2026-12-11T17:47:34-06:00",
+   "created": "2026-09-28T11:39:00-05:00",
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": true
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 72,
+   "weighted": 72.5,
+   "tier": "Gold",
+   "grade": "B+",
+   "expected": 8679,
+   "engagementSignals": 5,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 95,
+     "points": 17.1,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 71,
+     "points": 10,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 97,
+     "points": 11.7,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 40,
+     "points": 5.6,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 91,
+     "points": 9.1,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
    "rank": 5,
    "prevRank": 5,
    "id": "1843523000058567001",
@@ -514,7 +514,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T13:38:21-06:00",
    "created": null,
    "phone": null,
@@ -528,7 +528,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 72,
-   "weighted": 72.1,
+   "weighted": 71.9,
    "tier": "Gold",
    "grade": "B+",
    "expected": 8061,
@@ -561,8 +561,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -613,7 +613,7 @@
    "estimate": 50000,
    "estimateInferred": false,
    "closingPct": 60,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:08-06:00",
    "created": null,
    "phone": null,
@@ -627,7 +627,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 71,
-   "weighted": 70.9,
+   "weighted": 70.8,
    "tier": "Silver",
    "grade": "B",
    "expected": 33727,
@@ -660,8 +660,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -694,105 +694,6 @@
   },
   {
    "rank": 7,
-   "prevRank": 7,
-   "id": "1843523000062330147",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000062330147",
-   "account": "Creative Service Partners",
-   "contact": null,
-   "title": null,
-   "owner": "Travis French",
-   "ae": "Travis French",
-   "bdr": null,
-   "stage": "Pending Revenue",
-   "industry": "Private Equity",
-   "source": "Referral",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 75,
-   "daysSinceActivity": 17,
-   "lastActivity": "2026-11-25T12:06:16-06:00",
-   "created": null,
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": true,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 71,
-   "weighted": 70.6,
-   "tier": "Silver",
-   "grade": "B",
-   "expected": 8723,
-   "engagementSignals": 5,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 95,
-     "points": 17.1,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 71,
-     "points": 10,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 40,
-     "points": 5.6,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 94,
-     "points": 9.4,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 8,
    "prevRank": 8,
    "id": "1843523000057015482",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057015482",
@@ -811,7 +712,7 @@
    "estimate": 12000,
    "estimateInferred": false,
    "closingPct": 75,
-   "daysSinceActivity": 9,
+   "daysSinceActivity": 10,
    "lastActivity": "2026-12-03T11:46:53-06:00",
    "created": null,
    "phone": null,
@@ -825,7 +726,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 71,
-   "weighted": 71.2,
+   "weighted": 71.1,
    "tier": "Silver",
    "grade": "B",
    "expected": 8644,
@@ -858,8 +759,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 89,
-     "points": 10.6,
+     "pct": 88,
+     "points": 10.5,
      "max": 12,
      "pending": false
     },
@@ -891,8 +792,8 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate. Held back by industry fit — HVAC converts at 33% historically (91 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 9,
-   "prevRank": 10,
+   "rank": 8,
+   "prevRank": 9,
    "id": "1843523000072459060",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000072459060",
    "account": "John Beal Roofing",
@@ -990,8 +891,8 @@
    "summary": "Ranked on a $35,000 first-campaign estimate and sitting at Pending Revenue. Held back by lead source quality — Web Research leads convert at 32%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 10,
-   "prevRank": 11,
+   "rank": 9,
+   "prevRank": 10,
    "id": "1843523000075313112",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000075313112",
    "account": "Trinity Hunt Partners",
@@ -1009,7 +910,7 @@
    "estimate": 25000,
    "estimateInferred": false,
    "closingPct": 90,
-   "daysSinceActivity": 5,
+   "daysSinceActivity": 6,
    "lastActivity": "2026-12-07T11:52:33-06:00",
    "created": "2026-10-07T16:44:00-05:00",
    "phone": null,
@@ -1023,7 +924,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 70,
-   "weighted": 70.2,
+   "weighted": 70.1,
    "tier": "Silver",
    "grade": "B",
    "expected": 16074,
@@ -1056,8 +957,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 94,
-     "points": 11.2,
+     "pct": 92,
+     "points": 11.1,
      "max": 12,
      "pending": false
     },
@@ -1089,8 +990,107 @@
    "summary": "Ranked on a $25,000 first-campaign estimate and sitting at Pending Revenue. Held back by lead source quality — Web Research leads convert at 32%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
+   "rank": 10,
+   "prevRank": 7,
+   "id": "1843523000062330147",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000062330147",
+   "account": "Creative Service Partners",
+   "contact": null,
+   "title": null,
+   "owner": "Travis French",
+   "ae": "Travis French",
+   "bdr": null,
+   "stage": "Pending Revenue",
+   "industry": "Private Equity",
+   "source": "Referral",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 75,
+   "daysSinceActivity": 18,
+   "lastActivity": "2026-11-25T12:06:16-06:00",
+   "created": null,
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": true,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 70,
+   "weighted": 70.5,
+   "tier": "Silver",
+   "grade": "B",
+   "expected": 8723,
+   "engagementSignals": 5,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 95,
+     "points": 17.1,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 71,
+     "points": 10,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 79,
+     "points": 9.4,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 40,
+     "points": 5.6,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 94,
+     "points": 9.4,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
    "rank": 11,
-   "prevRank": 9,
+   "prevRank": 11,
    "id": "1843523000057039634",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057039634",
    "account": "Uassist ME",
@@ -1108,7 +1108,7 @@
    "estimate": 12000,
    "estimateInferred": false,
    "closingPct": 50,
-   "daysSinceActivity": 11,
+   "daysSinceActivity": 12,
    "lastActivity": "2026-12-01T12:16:02-06:00",
    "created": null,
    "phone": null,
@@ -1122,7 +1122,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 70,
-   "weighted": 70.4,
+   "weighted": 70.2,
    "tier": "Silver",
    "grade": "B",
    "expected": 8406,
@@ -1155,8 +1155,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 86,
-     "points": 10.4,
+     "pct": 85,
+     "points": 10.2,
      "max": 12,
      "pending": false
     },
@@ -1189,105 +1189,6 @@
   },
   {
    "rank": 12,
-   "prevRank": 12,
-   "id": "1843523000061519214",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000061519214",
-   "account": "Half Moon Plumbing & Electrical",
-   "contact": null,
-   "title": null,
-   "owner": "Timothy Pinsel",
-   "ae": "Dan Royal",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Home Services",
-   "source": "Referral",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 50,
-   "daysSinceActivity": 12,
-   "lastActivity": "2026-11-30T13:33:14-06:00",
-   "created": null,
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": true,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 70,
-   "weighted": 69.6,
-   "tier": "Silver",
-   "grade": "B",
-   "expected": 7671,
-   "engagementSignals": 6,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 86,
-     "points": 12,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 33,
-     "points": 4.7,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 94,
-     "points": 9.4,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Home Services converts at 31% historically (104 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 13,
    "prevRank": 13,
    "id": "1843523000061328771",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000061328771",
@@ -1306,7 +1207,7 @@
    "estimate": 50000,
    "estimateInferred": false,
    "closingPct": 75,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T12:07:58-06:00",
    "created": null,
    "phone": null,
@@ -1320,7 +1221,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 69,
-   "weighted": 69.2,
+   "weighted": 69,
    "tier": "Silver",
    "grade": "B",
    "expected": 30827,
@@ -1353,8 +1254,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -1386,7 +1287,7 @@
    "summary": "Ranked on a $50,000 first-campaign estimate and sitting at Pending Revenue. Held back by lead source quality — ZoomInfo leads convert at 25%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 14,
+   "rank": 13,
    "prevRank": 14,
    "id": "1843523000070048016",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000070048016",
@@ -1405,7 +1306,7 @@
    "estimate": 45000,
    "estimateInferred": false,
    "closingPct": 90,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T10:31:13-06:00",
    "created": "2026-07-27T10:59:00-05:00",
    "phone": null,
@@ -1419,7 +1320,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 69,
-   "weighted": 68.9,
+   "weighted": 68.8,
    "tier": "Silver",
    "grade": "B",
    "expected": 24991,
@@ -1452,8 +1353,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -1485,7 +1386,7 @@
    "summary": "Ranked on a $45,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 15,
+   "rank": 14,
    "prevRank": 15,
    "id": "1843523000061082037",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000061082037",
@@ -1504,7 +1405,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:16-06:00",
    "created": null,
    "phone": null,
@@ -1518,7 +1419,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 69,
-   "weighted": 69.3,
+   "weighted": 69.2,
    "tier": "Silver",
    "grade": "B",
    "expected": 8510,
@@ -1551,8 +1452,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -1584,7 +1485,7 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — HVAC converts at 33% historically (91 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 16,
+   "rank": 15,
    "prevRank": 16,
    "id": "1843523000059152407",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000059152407",
@@ -1603,7 +1504,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T15:40:52-06:00",
    "created": null,
    "phone": null,
@@ -1617,7 +1518,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 69,
-   "weighted": 68.8,
+   "weighted": 68.6,
    "tier": "Silver",
    "grade": "B",
    "expected": 8321,
@@ -1650,8 +1551,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -1683,6 +1584,105 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Distinct converts at 24% historically (6 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
+   "rank": 16,
+   "prevRank": 12,
+   "id": "1843523000061519214",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000061519214",
+   "account": "Half Moon Plumbing & Electrical",
+   "contact": null,
+   "title": null,
+   "owner": "Timothy Pinsel",
+   "ae": "Dan Royal",
+   "bdr": null,
+   "stage": "Zoom Sat",
+   "industry": "Home Services",
+   "source": "Referral",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 50,
+   "daysSinceActivity": 13,
+   "lastActivity": "2026-11-30T13:33:14-06:00",
+   "created": null,
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": true,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 69,
+   "weighted": 69.5,
+   "tier": "Silver",
+   "grade": "B",
+   "expected": 7671,
+   "engagementSignals": 6,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 80,
+     "points": 14.4,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 86,
+     "points": 12,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 84,
+     "points": 10.1,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 33,
+     "points": 4.7,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 94,
+     "points": 9.4,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Home Services converts at 31% historically (104 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
    "rank": 17,
    "prevRank": 17,
    "id": "1843523000057238412",
@@ -1702,7 +1702,7 @@
    "estimate": 50000,
    "estimateInferred": false,
    "closingPct": 60,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T12:57:32-06:00",
    "created": null,
    "phone": null,
@@ -1716,7 +1716,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 68,
-   "weighted": 67.9,
+   "weighted": 67.7,
    "tier": "Silver",
    "grade": "B",
    "expected": 32662,
@@ -1749,8 +1749,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -1783,105 +1783,6 @@
   },
   {
    "rank": 18,
-   "prevRank": 18,
-   "id": "1843523000077505360",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000077505360",
-   "account": "Xperience Roofing",
-   "contact": null,
-   "title": null,
-   "owner": "Timothy Pinsel",
-   "ae": "Dan Royal",
-   "bdr": null,
-   "stage": "Pending Revenue",
-   "industry": "Roofing Commercial",
-   "source": "LinkedIn",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "hail911",
-   "estimate": 30000,
-   "estimateInferred": false,
-   "closingPct": 75,
-   "daysSinceActivity": 10,
-   "lastActivity": "2026-12-02T12:55:48-06:00",
-   "created": "2026-10-30T12:44:00-05:00",
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 68,
-   "weighted": 67.6,
-   "tier": "Silver",
-   "grade": "B",
-   "expected": 19681,
-   "engagementSignals": 3,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 87,
-     "points": 19.1,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 95,
-     "points": 17.1,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 43,
-     "points": 6,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 88,
-     "points": 10.5,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 58,
-     "points": 8.2,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 17,
-     "points": 1.7,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on a $30,000 first-campaign estimate and sitting at Pending Revenue. Held back by lead source quality — LinkedIn leads convert at 21%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 19,
    "prevRank": 19,
    "id": "1843523000063441145",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000063441145",
@@ -1900,7 +1801,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T08:35:47-06:00",
    "created": "2026-05-01T12:07:00-05:00",
    "phone": null,
@@ -1914,7 +1815,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 68,
-   "weighted": 68.3,
+   "weighted": 68.2,
    "tier": "Silver",
    "grade": "B",
    "expected": 8571,
@@ -1947,8 +1848,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -1980,7 +1881,7 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Home Services converts at 31% historically (104 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 20,
+   "rank": 19,
    "prevRank": 20,
    "id": "1843523000080037028",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000080037028",
@@ -2079,7 +1980,7 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — HVAC converts at 33% historically (91 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 21,
+   "rank": 20,
    "prevRank": 21,
    "id": "1843523000063559238",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000063559238",
@@ -2098,7 +1999,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T10:41:02-06:00",
    "created": "2026-05-01T12:53:00-05:00",
    "phone": null,
@@ -2112,7 +2013,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 68,
-   "weighted": 68.1,
+   "weighted": 67.9,
    "tier": "Silver",
    "grade": "B",
    "expected": 7744,
@@ -2145,8 +2046,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -2178,8 +2079,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — HVAC converts at 33% historically (91 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 22,
-   "prevRank": 24,
+   "rank": 21,
+   "prevRank": 22,
    "id": "1843523000073242224",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000073242224",
    "account": "Marr's Heating, AC, Plumbing and Electrical",
@@ -2197,7 +2098,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 4,
+   "daysSinceActivity": 5,
    "lastActivity": "2026-12-08T14:58:08-06:00",
    "created": "2026-09-11T15:30:00-05:00",
    "phone": null,
@@ -2211,7 +2112,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 68,
-   "weighted": 68.3,
+   "weighted": 68.1,
    "tier": "Silver",
    "grade": "B",
    "expected": 7260,
@@ -2244,8 +2145,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 95,
-     "points": 11.4,
+     "pct": 94,
+     "points": 11.2,
      "max": 12,
      "pending": false
     },
@@ -2277,8 +2178,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — HVAC converts at 33% historically (91 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 23,
-   "prevRank": 26,
+   "rank": 22,
+   "prevRank": 23,
    "id": "1843523000057324100",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057324100",
    "account": "Schneller & Knochelmann",
@@ -2296,7 +2197,7 @@
    "estimate": 50000,
    "estimateInferred": false,
    "closingPct": 50,
-   "daysSinceActivity": 10,
+   "daysSinceActivity": 11,
    "lastActivity": "2026-12-02T13:50:11-06:00",
    "created": null,
    "phone": null,
@@ -2310,7 +2211,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 67,
+   "weighted": 66.9,
    "tier": "Silver",
    "grade": "B",
    "expected": 29995,
@@ -2343,8 +2244,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 88,
-     "points": 10.5,
+     "pct": 86,
+     "points": 10.4,
      "max": 12,
      "pending": false
     },
@@ -2376,127 +2277,28 @@
    "summary": "Ranked on a $50,000 first-campaign estimate and sitting at Zoom Sat. Held back by engagement depth — 2 of 10 engagement signals present. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 24,
-   "prevRank": 27,
-   "id": "1843523000059924139",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000059924139",
-   "account": "Chesapeake Health Care",
+   "rank": 23,
+   "prevRank": 18,
+   "id": "1843523000077505360",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000077505360",
+   "account": "Xperience Roofing",
    "contact": null,
    "title": null,
    "owner": "Timothy Pinsel",
    "ae": "Dan Royal",
    "bdr": null,
    "stage": "Pending Revenue",
-   "industry": "Medical",
-   "source": "ZoomInfo",
+   "industry": "Roofing Commercial",
+   "source": "LinkedIn",
    "entity": "Elite Call",
    "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 50000,
-   "estimateInferred": false,
-   "closingPct": 75,
-   "daysSinceActivity": 12,
-   "lastActivity": "2026-11-30T13:37:12-06:00",
-   "created": null,
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 67,
-   "weighted": 66.5,
-   "tier": "Silver",
-   "grade": "B",
-   "expected": 27507,
-   "engagementSignals": 5,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 100,
-     "points": 22,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 95,
-     "points": 17.1,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 71,
-     "points": 10,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 0,
-     "points": 0,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 22,
-     "points": 2.2,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on a $50,000 first-campaign estimate and sitting at Pending Revenue. Held back by industry fit — Medical converts at 9% historically (31 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 25,
-   "prevRank": 28,
-   "id": "1843523000080044066",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000080044066",
-   "account": "FridgeWize",
-   "contact": null,
-   "title": null,
-   "owner": "Kaden Randazzo",
-   "ae": "Kaden Randazo",
-   "bdr": null,
-   "stage": "Pending Revenue",
-   "industry": "Home Services",
-   "source": "Web Research",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
+   "brand": "hail911",
    "estimate": 30000,
    "estimateInferred": false,
-   "closingPct": 90,
-   "daysSinceActivity": 3,
-   "lastActivity": "2026-12-09T10:34:20-06:00",
-   "created": "2026-11-30T10:32:00-06:00",
+   "closingPct": 75,
+   "daysSinceActivity": 11,
+   "lastActivity": "2026-12-02T12:55:48-06:00",
+   "created": "2026-10-30T12:44:00-05:00",
    "phone": null,
    "email": null,
    "website": null,
@@ -2508,10 +2310,10 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 66.6,
+   "weighted": 67.4,
    "tier": "Silver",
    "grade": "B",
-   "expected": 18911,
+   "expected": 19681,
    "engagementSignals": 3,
    "components": [
     {
@@ -2541,24 +2343,24 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 96,
-     "points": 11.5,
+     "pct": 86,
+     "points": 10.4,
      "max": 12,
      "pending": false
     },
     {
      "key": "industry",
      "label": "Industry fit",
-     "pct": 33,
-     "points": 4.7,
+     "pct": 58,
+     "points": 8.2,
      "max": 14,
      "pending": false
     },
     {
      "key": "source",
      "label": "Lead source quality",
-     "pct": 32,
-     "points": 3.2,
+     "pct": 17,
+     "points": 1.7,
      "max": 10,
      "pending": false
     },
@@ -2571,11 +2373,11 @@
      "pending": true
     }
    ],
-   "summary": "Ranked on a $30,000 first-campaign estimate and sitting at Pending Revenue. Held back by lead source quality — Web Research leads convert at 32%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+   "summary": "Ranked on a $30,000 first-campaign estimate and sitting at Pending Revenue. Held back by lead source quality — LinkedIn leads convert at 21%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 26,
-   "prevRank": 29,
+   "rank": 24,
+   "prevRank": 26,
    "id": "1843523000070577012",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000070577012",
    "account": "WyattWorks",
@@ -2593,7 +2395,7 @@
    "estimate": 32500,
    "estimateInferred": false,
    "closingPct": 90,
-   "daysSinceActivity": 2,
+   "daysSinceActivity": 3,
    "lastActivity": "2026-12-10T13:40:01-06:00",
    "created": "2026-08-03T15:04:00-05:00",
    "phone": null,
@@ -2607,7 +2409,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 67.1,
+   "weighted": 66.9,
    "tier": "Silver",
    "grade": "B",
    "expected": 16749,
@@ -2640,8 +2442,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 97,
-     "points": 11.7,
+     "pct": 96,
+     "points": 11.5,
      "max": 12,
      "pending": false
     },
@@ -2673,8 +2475,8 @@
    "summary": "Ranked on a $32,500 first-campaign estimate and sitting at Zoom Booked. Held back by lead source quality — Web Research leads convert at 32%. Zoom on the calendar; confirm attendance to protect the slot. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 27,
-   "prevRank": 30,
+   "rank": 25,
+   "prevRank": 27,
    "id": "1843523000072862018",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000072862018",
    "account": "Healthtrax Fitness & Wellness",
@@ -2692,7 +2494,7 @@
    "estimate": 15000,
    "estimateInferred": false,
    "closingPct": 70,
-   "daysSinceActivity": 10,
+   "daysSinceActivity": 11,
    "lastActivity": "2026-12-02T11:11:41-06:00",
    "created": "2026-09-03T11:41:00-05:00",
    "phone": null,
@@ -2706,7 +2508,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 66.9,
+   "weighted": 66.8,
    "tier": "Silver",
    "grade": "B",
    "expected": 9110,
@@ -2739,8 +2541,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 88,
-     "points": 10.5,
+     "pct": 86,
+     "points": 10.4,
      "max": 12,
      "pending": false
     },
@@ -2772,8 +2574,8 @@
    "summary": "Ranked on a $15,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 28,
-   "prevRank": 31,
+   "rank": 26,
+   "prevRank": 28,
    "id": "1843523000073057011",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000073057011",
    "account": "Sila Services",
@@ -2791,7 +2593,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 10,
+   "daysSinceActivity": 11,
    "lastActivity": "2026-12-02T14:07:08-06:00",
    "created": "2026-09-08T07:43:00-05:00",
    "phone": null,
@@ -2805,7 +2607,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 66.9,
+   "weighted": 66.7,
    "tier": "Silver",
    "grade": "B",
    "expected": 7823,
@@ -2838,8 +2640,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 88,
-     "points": 10.5,
+     "pct": 86,
+     "points": 10.4,
      "max": 12,
      "pending": false
     },
@@ -2871,107 +2673,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 29,
-   "prevRank": 32,
-   "id": "1843523000069455059",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000069455059",
-   "account": "Renovus Capital Partners",
-   "contact": null,
-   "title": null,
-   "owner": "Timothy Pinsel",
-   "ae": "Tim Pinsel",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Private Equity",
-   "source": "Referral",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 50,
-   "daysSinceActivity": 12,
-   "lastActivity": "2026-11-30T10:42:14-06:00",
-   "created": "2026-07-20T12:42:00-05:00",
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": true,
-    "warboard": true,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 67,
-   "weighted": 66.6,
-   "tier": "Silver",
-   "grade": "B",
-   "expected": 7823,
-   "engagementSignals": 4,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 57,
-     "points": 8,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 40,
-     "points": 5.6,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 94,
-     "points": 9.4,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 30,
-   "prevRank": 22,
+   "rank": 27,
+   "prevRank": 30,
    "id": "1843523000060626022",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000060626022",
    "account": "Smith's Plumbing, Heating & Air",
@@ -2989,7 +2692,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:16-06:00",
    "created": null,
    "phone": null,
@@ -3003,7 +2706,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 67.4,
+   "weighted": 67.3,
    "tier": "Silver",
    "grade": "B",
    "expected": 7744,
@@ -3036,8 +2739,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -3069,8 +2772,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — HVAC converts at 33% historically (91 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 31,
-   "prevRank": 23,
+   "rank": 28,
+   "prevRank": 31,
    "id": "1843523000058814071",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000058814071",
    "account": "Dustin's Plumbing, Heating and A/C Repair",
@@ -3088,7 +2791,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 3,
+   "daysSinceActivity": 4,
    "lastActivity": "2026-12-09T15:31:59-06:00",
    "created": null,
    "phone": null,
@@ -3102,7 +2805,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 67.4,
+   "weighted": 67.2,
    "tier": "Silver",
    "grade": "B",
    "expected": 7744,
@@ -3135,8 +2838,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 96,
-     "points": 11.5,
+     "pct": 95,
+     "points": 11.4,
      "max": 12,
      "pending": false
     },
@@ -3168,8 +2871,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — HVAC converts at 33% historically (91 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 32,
-   "prevRank": 33,
+   "rank": 29,
+   "prevRank": 32,
    "id": "1843523000080169094",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000080169094",
    "account": "ICE Cooling",
@@ -3187,7 +2890,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 3,
+   "daysSinceActivity": 4,
    "lastActivity": "2026-12-09T16:53:08-06:00",
    "created": "2026-12-01T11:19:00-06:00",
    "phone": null,
@@ -3201,7 +2904,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 66.7,
+   "weighted": 66.5,
    "tier": "Silver",
    "grade": "B",
    "expected": 7628,
@@ -3234,8 +2937,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 96,
-     "points": 11.5,
+     "pct": 95,
+     "points": 11.4,
      "max": 12,
      "pending": false
     },
@@ -3267,8 +2970,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Home Services converts at 31% historically (104 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 33,
-   "prevRank": 34,
+   "rank": 30,
+   "prevRank": 33,
    "id": "1843523000058685072",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000058685072",
    "account": "USA Proflow Plumbing",
@@ -3286,7 +2989,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T10:41:01-06:00",
    "created": null,
    "phone": null,
@@ -3300,7 +3003,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 67.2,
+   "weighted": 67.1,
    "tier": "Silver",
    "grade": "B",
    "expected": 7604,
@@ -3333,8 +3036,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -3366,8 +3069,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Plumbing converts at 29% historically (7 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 34,
-   "prevRank": 35,
+   "rank": 31,
+   "prevRank": 34,
    "id": "1843523000068447113",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000068447113",
    "account": "Galaxy Service Partners / Guild Garage Group",
@@ -3385,7 +3088,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 4,
+   "daysSinceActivity": 5,
    "lastActivity": "2026-12-08T13:22:09-06:00",
    "created": "2026-07-09T10:33:00-05:00",
    "phone": null,
@@ -3399,7 +3102,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 66.7,
+   "weighted": 66.6,
    "tier": "Silver",
    "grade": "B",
    "expected": 7330,
@@ -3432,8 +3135,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 95,
-     "points": 11.4,
+     "pct": 94,
+     "points": 11.2,
      "max": 12,
      "pending": false
     },
@@ -3465,8 +3168,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 35,
-   "prevRank": 36,
+   "rank": 32,
+   "prevRank": 35,
    "id": "1843523000073649022",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000073649022",
    "account": "Deer Valley Plumbing",
@@ -3484,7 +3187,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T10:59:11-06:00",
    "created": "2026-09-18T09:35:00-05:00",
    "phone": null,
@@ -3498,7 +3201,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 67.1,
+   "weighted": 66.9,
    "tier": "Silver",
    "grade": "B",
    "expected": 7251,
@@ -3531,8 +3234,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -3564,8 +3267,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — HVAC converts at 33% historically (91 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 36,
-   "prevRank": 25,
+   "rank": 33,
+   "prevRank": 36,
    "id": "1843523000080855017",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000080855017",
    "account": "Superstition Plumbing",
@@ -3583,7 +3286,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 30,
-   "daysSinceActivity": 1,
+   "daysSinceActivity": 2,
    "lastActivity": "2026-12-11T13:40:04-06:00",
    "created": "2026-12-11T10:43:00-06:00",
    "phone": null,
@@ -3597,7 +3300,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 67,
-   "weighted": 67.4,
+   "weighted": 67.2,
    "tier": "Silver",
    "grade": "B",
    "expected": 7124,
@@ -3630,8 +3333,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 99,
-     "points": 11.8,
+     "pct": 97,
+     "points": 11.7,
      "max": 12,
      "pending": false
     },
@@ -3663,28 +3366,28 @@
    "summary": "Ranked on a $12,000 first-campaign estimate (inferred from category median — no estimate on record) and sitting at Zoom Booked. Held back by industry fit — Plumbing converts at 29% historically (7 closed records). Zoom on the calendar; confirm attendance to protect the slot. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 37,
-   "prevRank": 38,
-   "id": "1843523000072287074",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000072287074",
-   "account": "A-Star Air Conditioning and Plumbing",
+   "rank": 34,
+   "prevRank": 24,
+   "id": "1843523000059924139",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000059924139",
+   "account": "Chesapeake Health Care",
    "contact": null,
    "title": null,
-   "owner": "Kaden Randazzo",
-   "ae": "Kaden Randazo",
+   "owner": "Timothy Pinsel",
+   "ae": "Dan Royal",
    "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Home Services",
-   "source": "Web Research",
+   "stage": "Pending Revenue",
+   "industry": "Medical",
+   "source": "ZoomInfo",
    "entity": "Elite Call",
    "pipeline": "Leads Pipeline",
    "brand": "elitecall",
-   "estimate": 25000,
+   "estimate": 50000,
    "estimateInferred": false,
-   "closingPct": 80,
-   "daysSinceActivity": 12,
-   "lastActivity": "2026-11-30T13:55:30-06:00",
-   "created": "2026-08-24T12:43:00-05:00",
+   "closingPct": 75,
+   "daysSinceActivity": 13,
+   "lastActivity": "2026-11-30T13:37:12-06:00",
+   "created": null,
    "phone": null,
    "email": null,
    "website": null,
@@ -3696,25 +3399,25 @@
    "notes": null,
    "nextSteps": null,
    "score": 66,
-   "weighted": 65.6,
+   "weighted": 66.4,
    "tier": "Silver",
    "grade": "B",
-   "expected": 13884,
+   "expected": 27507,
    "engagementSignals": 5,
    "components": [
     {
      "key": "revenue",
      "label": "Revenue potential",
-     "pct": 82,
-     "points": 18.1,
+     "pct": 100,
+     "points": 22,
      "max": 22,
      "pending": false
     },
     {
      "key": "stage",
      "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
+     "pct": 95,
+     "points": 17.1,
      "max": 18,
      "pending": false
     },
@@ -3729,8 +3432,107 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 0,
+     "points": 0,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 22,
+     "points": 2.2,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on a $50,000 first-campaign estimate and sitting at Pending Revenue. Held back by industry fit — Medical converts at 9% historically (31 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 35,
+   "prevRank": 25,
+   "id": "1843523000080044066",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000080044066",
+   "account": "FridgeWize",
+   "contact": null,
+   "title": null,
+   "owner": "Kaden Randazzo",
+   "ae": "Kaden Randazo",
+   "bdr": null,
+   "stage": "Pending Revenue",
+   "industry": "Home Services",
+   "source": "Web Research",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 30000,
+   "estimateInferred": false,
+   "closingPct": 90,
+   "daysSinceActivity": 4,
+   "lastActivity": "2026-12-09T10:34:20-06:00",
+   "created": "2026-11-30T10:32:00-06:00",
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 66,
+   "weighted": 66.5,
+   "tier": "Silver",
+   "grade": "B",
+   "expected": 18911,
+   "engagementSignals": 3,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 87,
+     "points": 19.1,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 95,
+     "points": 17.1,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 43,
+     "points": 6,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 95,
+     "points": 11.4,
      "max": 12,
      "pending": false
     },
@@ -3759,11 +3561,110 @@
      "pending": true
     }
    ],
-   "summary": "Ranked on a $25,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+   "summary": "Ranked on a $30,000 first-campaign estimate and sitting at Pending Revenue. Held back by lead source quality — Web Research leads convert at 32%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 38,
-   "prevRank": 39,
+   "rank": 36,
+   "prevRank": 29,
+   "id": "1843523000069455059",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000069455059",
+   "account": "Renovus Capital Partners",
+   "contact": null,
+   "title": null,
+   "owner": "Timothy Pinsel",
+   "ae": "Tim Pinsel",
+   "bdr": null,
+   "stage": "Zoom Sat",
+   "industry": "Private Equity",
+   "source": "Referral",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 50,
+   "daysSinceActivity": 13,
+   "lastActivity": "2026-11-30T10:42:14-06:00",
+   "created": "2026-07-20T12:42:00-05:00",
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": true,
+    "warboard": true,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 66,
+   "weighted": 66.4,
+   "tier": "Silver",
+   "grade": "B",
+   "expected": 7823,
+   "engagementSignals": 4,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 80,
+     "points": 14.4,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 57,
+     "points": 8,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 84,
+     "points": 10.1,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 40,
+     "points": 5.6,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 94,
+     "points": 9.4,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 37,
+   "prevRank": 38,
    "id": "1843523000070307055",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000070307055",
    "account": "Paragon Heating, Cooling, and Tankless Inc.",
@@ -3781,7 +3682,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 5,
+   "daysSinceActivity": 6,
    "lastActivity": "2026-12-07T15:25:34-06:00",
    "created": "2026-07-30T10:53:00-05:00",
    "phone": null,
@@ -3795,7 +3696,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 66,
-   "weighted": 66.1,
+   "weighted": 66,
    "tier": "Silver",
    "grade": "B",
    "expected": 7260,
@@ -3828,8 +3729,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 94,
-     "points": 11.2,
+     "pct": 92,
+     "points": 11.1,
      "max": 12,
      "pending": false
     },
@@ -3861,8 +3762,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — HVAC converts at 33% historically (91 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 39,
-   "prevRank": 40,
+   "rank": 38,
+   "prevRank": 39,
    "id": "1843523000057059326",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057059326",
    "account": "Blue Jay Roofing",
@@ -3880,7 +3781,7 @@
    "estimate": 3500,
    "estimateInferred": false,
    "closingPct": 50,
-   "daysSinceActivity": 5,
+   "daysSinceActivity": 6,
    "lastActivity": "2026-12-07T15:16:16-06:00",
    "created": null,
    "phone": null,
@@ -3894,7 +3795,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 66,
-   "weighted": 66,
+   "weighted": 65.9,
    "tier": "Silver",
    "grade": "B",
    "expected": 2625,
@@ -3927,8 +3828,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 94,
-     "points": 11.2,
+     "pct": 92,
+     "points": 11.1,
      "max": 12,
      "pending": false
     },
@@ -3960,8 +3861,8 @@
    "summary": "Ranked on sitting at Zoom Sat and Roofing Residential converts at 69% historically (212 closed records). Held back by engagement depth — 3 of 10 engagement signals present. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 40,
-   "prevRank": 41,
+   "rank": 39,
+   "prevRank": 40,
    "id": "1843523000057180561",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057180561",
    "account": "Astound Broadband",
@@ -3979,7 +3880,7 @@
    "estimate": 50000,
    "estimateInferred": false,
    "closingPct": 20,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T11:30:08-06:00",
    "created": null,
    "phone": null,
@@ -3993,7 +3894,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 64.8,
+   "weighted": 64.7,
    "tier": "Silver",
    "grade": "B",
    "expected": 29977,
@@ -4026,8 +3927,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -4059,8 +3960,8 @@
    "summary": "Ranked on a $50,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — LinkedIn leads convert at 21%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 41,
-   "prevRank": 42,
+   "rank": 40,
+   "prevRank": 41,
    "id": "1843523000069427141",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000069427141",
    "account": "Guardian Dentistry Partners",
@@ -4078,7 +3979,7 @@
    "estimate": 50000,
    "estimateInferred": false,
    "closingPct": 75,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:10-06:00",
    "created": "2026-07-20T08:13:00-05:00",
    "phone": null,
@@ -4092,7 +3993,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 65.3,
+   "weighted": 65.2,
    "tier": "Silver",
    "grade": "B",
    "expected": 27163,
@@ -4125,8 +4026,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -4158,8 +4059,8 @@
    "summary": "Ranked on a $50,000 first-campaign estimate and sitting at Pending Revenue. Held back by industry fit — Medical converts at 9% historically (31 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 42,
-   "prevRank": 43,
+   "rank": 41,
+   "prevRank": 42,
    "id": "1843523000057045942",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057045942",
    "account": "United Comfort Group",
@@ -4177,7 +4078,7 @@
    "estimate": 33000,
    "estimateInferred": false,
    "closingPct": 100,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T14:32:46-06:00",
    "created": null,
    "phone": null,
@@ -4191,7 +4092,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 65.2,
+   "weighted": 65,
    "tier": "Silver",
    "grade": "B",
    "expected": 19604,
@@ -4224,8 +4125,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -4257,8 +4158,8 @@
    "summary": "Ranked on a $33,000 first-campaign estimate and sitting at Pending Revenue. Held back by lead source quality — Cold Calls leads convert at 14%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 43,
-   "prevRank": 37,
+   "rank": 42,
+   "prevRank": 43,
    "id": "1843523000079681532",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000079681532",
    "account": "Wilson Plumbing/Eco Air Conditioning",
@@ -4276,7 +4177,7 @@
    "estimate": 30000,
    "estimateInferred": false,
    "closingPct": 70,
-   "daysSinceActivity": 10,
+   "daysSinceActivity": 11,
    "lastActivity": "2026-12-02T11:11:17-06:00",
    "created": "2026-11-24T14:13:00-06:00",
    "phone": null,
@@ -4290,7 +4191,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 65.4,
+   "weighted": 65.2,
    "tier": "Silver",
    "grade": "B",
    "expected": 16040,
@@ -4323,8 +4224,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 88,
-     "points": 10.5,
+     "pct": 86,
+     "points": 10.4,
      "max": 12,
      "pending": false
     },
@@ -4356,7 +4257,7 @@
    "summary": "Ranked on a $30,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — LinkedIn leads convert at 21%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 44,
+   "rank": 43,
    "prevRank": 44,
    "id": "1843523000057270578",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057270578",
@@ -4375,7 +4276,7 @@
    "estimate": 25000,
    "estimateInferred": false,
    "closingPct": 20,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:05:11-06:00",
    "created": null,
    "phone": null,
@@ -4389,7 +4290,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 64.8,
+   "weighted": 64.7,
    "tier": "Silver",
    "grade": "B",
    "expected": 15160,
@@ -4422,8 +4323,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -4455,6 +4356,105 @@
    "summary": "Ranked on a $25,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — ZoomInfo leads convert at 25%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
+   "rank": 44,
+   "prevRank": 37,
+   "id": "1843523000072287074",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000072287074",
+   "account": "A-Star Air Conditioning and Plumbing",
+   "contact": null,
+   "title": null,
+   "owner": "Kaden Randazzo",
+   "ae": "Kaden Randazo",
+   "bdr": null,
+   "stage": "Zoom Sat",
+   "industry": "Home Services",
+   "source": "Web Research",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 25000,
+   "estimateInferred": false,
+   "closingPct": 80,
+   "daysSinceActivity": 13,
+   "lastActivity": "2026-11-30T13:55:30-06:00",
+   "created": "2026-08-24T12:43:00-05:00",
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 65,
+   "weighted": 65.4,
+   "tier": "Silver",
+   "grade": "B",
+   "expected": 13884,
+   "engagementSignals": 5,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 82,
+     "points": 18.1,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 80,
+     "points": 14.4,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 71,
+     "points": 10,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 84,
+     "points": 10.1,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 33,
+     "points": 4.7,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 32,
+     "points": 3.2,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on a $25,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
    "rank": 45,
    "prevRank": 45,
    "id": "1843523000063176024",
@@ -4474,7 +4474,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 215,
+   "daysSinceActivity": 216,
    "lastActivity": "2026-05-11T13:36:35-05:00",
    "created": null,
    "phone": null,
@@ -4551,7 +4551,7 @@
      "pending": true
     }
    ],
-   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by recency of contact — last touched 215 days ago. No activity in 215 days; re-engagement required before this decays further. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by recency of contact — last touched 216 days ago. No activity in 216 days; re-engagement required before this decays further. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
    "rank": 46,
@@ -4573,7 +4573,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T13:32:59-06:00",
    "created": "2026-05-01T14:36:00-05:00",
    "phone": null,
@@ -4587,7 +4587,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 64.8,
+   "weighted": 64.6,
    "tier": "Silver",
    "grade": "B",
    "expected": 8644,
@@ -4620,8 +4620,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -4672,7 +4672,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:08:10-06:00",
    "created": "2026-07-09T13:32:00-05:00",
    "phone": null,
@@ -4686,7 +4686,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 65,
+   "weighted": 64.9,
    "tier": "Silver",
    "grade": "B",
    "expected": 8121,
@@ -4719,8 +4719,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -4771,7 +4771,7 @@
    "estimate": 10000,
    "estimateInferred": false,
    "closingPct": 75,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T14:32:46-06:00",
    "created": null,
    "phone": null,
@@ -4785,7 +4785,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 65,
+   "weighted": 64.9,
    "tier": "Silver",
    "grade": "B",
    "expected": 7107,
@@ -4818,8 +4818,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -4870,7 +4870,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 9,
+   "daysSinceActivity": 10,
    "lastActivity": "2026-12-03T11:49:28-06:00",
    "created": "2026-10-28T10:54:00-05:00",
    "phone": null,
@@ -4884,7 +4884,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 65.3,
+   "weighted": 65.2,
    "tier": "Silver",
    "grade": "B",
    "expected": 6898,
@@ -4917,8 +4917,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 89,
-     "points": 10.6,
+     "pct": 88,
+     "points": 10.5,
      "max": 12,
      "pending": false
     },
@@ -4969,7 +4969,7 @@
    "estimate": 9000,
    "estimateInferred": false,
    "closingPct": 75,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T13:35:23-06:00",
    "created": null,
    "phone": null,
@@ -4983,7 +4983,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 65.1,
+   "weighted": 65,
    "tier": "Silver",
    "grade": "B",
    "expected": 6703,
@@ -5016,8 +5016,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -5068,7 +5068,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 100,
-   "daysSinceActivity": 9,
+   "daysSinceActivity": 10,
    "lastActivity": "2026-12-03T11:46:58-06:00",
    "created": "2026-11-24T15:15:00-06:00",
    "phone": null,
@@ -5082,7 +5082,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 65,
-   "weighted": 65.2,
+   "weighted": 65.1,
    "tier": "Silver",
    "grade": "B",
    "expected": 6284,
@@ -5115,8 +5115,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 89,
-     "points": 10.6,
+     "pct": 88,
+     "points": 10.5,
      "max": 12,
      "pending": false
     },
@@ -5145,7 +5145,7 @@
      "pending": true
     }
    ],
-   "summary": "Ranked on a $12,000 first-campaign estimate (inferred from category median — no estimate on record) and last touched 9 days ago. Info sent and unanswered — next touch should carry a new reason to reply. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+   "summary": "Ranked on a $12,000 first-campaign estimate (inferred from category median — no estimate on record) and last touched 10 days ago. Info sent and unanswered — next touch should carry a new reason to reply. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
    "rank": 52,
@@ -5167,7 +5167,7 @@
    "estimate": 50000,
    "estimateInferred": false,
    "closingPct": 20,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:08-06:00",
    "created": null,
    "phone": null,
@@ -5181,7 +5181,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 64.2,
+   "weighted": 64,
    "tier": "Silver",
    "grade": "B",
    "expected": 25953,
@@ -5214,8 +5214,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -5248,106 +5248,7 @@
   },
   {
    "rank": 53,
-   "prevRank": 53,
-   "id": "1843523000057290786",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057290786",
-   "account": "USA Insulation",
-   "contact": null,
-   "title": null,
-   "owner": "Travis French",
-   "ae": "Travis French",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Home Services",
-   "source": "Web Research",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 36000,
-   "estimateInferred": false,
-   "closingPct": 50,
-   "daysSinceActivity": 12,
-   "lastActivity": "2026-11-30T11:28:46-06:00",
-   "created": null,
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 64,
-   "weighted": 63.6,
-   "tier": "Silver",
-   "grade": "B",
-   "expected": 19993,
-   "engagementSignals": 3,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 92,
-     "points": 20.2,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 43,
-     "points": 6,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 33,
-     "points": 4.7,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 32,
-     "points": 3.2,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on a $36,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 54,
-   "prevRank": 55,
+   "prevRank": 54,
    "id": "1843523000063099034",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000063099034",
    "account": "ACTEXAS",
@@ -5365,7 +5266,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:10-06:00",
    "created": null,
    "phone": null,
@@ -5379,7 +5280,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 64.1,
+   "weighted": 64,
    "tier": "Silver",
    "grade": "B",
    "expected": 8644,
@@ -5412,8 +5313,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -5445,8 +5346,8 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 55,
-   "prevRank": 56,
+   "rank": 54,
+   "prevRank": 55,
    "id": "1843523000071545039",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000071545039",
    "account": "Air Repair Pros",
@@ -5464,7 +5365,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:10-06:00",
    "created": "2026-08-13T12:45:00-05:00",
    "phone": null,
@@ -5478,7 +5379,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 63.7,
+   "weighted": 63.5,
    "tier": "Silver",
    "grade": "B",
    "expected": 8571,
@@ -5511,8 +5412,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -5544,8 +5445,8 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 56,
-   "prevRank": 57,
+   "rank": 55,
+   "prevRank": 56,
    "id": "1843523000077301091",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000077301091",
    "account": "Peachtree Restorations",
@@ -5563,7 +5464,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 18,
+   "daysSinceActivity": 19,
    "lastActivity": "2026-11-24T14:37:41-06:00",
    "created": "2026-10-28T17:56:00-05:00",
    "phone": null,
@@ -5577,7 +5478,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 64.1,
+   "weighted": 63.9,
    "tier": "Silver",
    "grade": "B",
    "expected": 8185,
@@ -5610,8 +5511,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 79,
-     "points": 9.4,
+     "pct": 78,
+     "points": 9.3,
      "max": 12,
      "pending": false
     },
@@ -5643,107 +5544,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 57,
-   "prevRank": 60,
-   "id": "1843523000057237359",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057237359",
-   "account": "Office Pride",
-   "contact": null,
-   "title": null,
-   "owner": "Timothy Pinsel",
-   "ae": "Tim Pinsel",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Other",
-   "source": "Website - In House",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 50,
-   "daysSinceActivity": 12,
-   "lastActivity": "2026-11-30T10:40:21-06:00",
-   "created": null,
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 64,
-   "weighted": 63.5,
-   "tier": "Silver",
-   "grade": "B",
-   "expected": 7967,
-   "engagementSignals": 2,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 29,
-     "points": 4,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 68,
-     "points": 9.5,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 64,
-     "points": 6.4,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 58,
-   "prevRank": 63,
+   "rank": 56,
+   "prevRank": 58,
    "id": "1843523000075842032",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000075842032",
    "account": "Precision Air",
@@ -5761,7 +5563,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 25,
+   "daysSinceActivity": 26,
    "lastActivity": "2026-11-17T09:13:49-06:00",
    "created": "2026-10-14T09:40:00-05:00",
    "phone": null,
@@ -5775,7 +5577,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 63.8,
+   "weighted": 63.7,
    "tier": "Silver",
    "grade": "B",
    "expected": 7451,
@@ -5808,8 +5610,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 72,
-     "points": 8.6,
+     "pct": 71,
+     "points": 8.5,
      "max": 12,
      "pending": false
     },
@@ -5841,8 +5643,8 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — BDR leads convert at 24%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 59,
-   "prevRank": 64,
+   "rank": 57,
+   "prevRank": 59,
    "id": "1843523000073198013",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000073198013",
    "account": "Fyzical (Tim + Travis)",
@@ -5860,7 +5662,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 26,
+   "daysSinceActivity": 27,
    "lastActivity": "2026-11-17T07:46:15-06:00",
    "created": "2026-09-10T09:40:00-05:00",
    "phone": null,
@@ -5874,7 +5676,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 64.2,
+   "weighted": 64.1,
    "tier": "Silver",
    "grade": "B",
    "expected": 7401,
@@ -5907,8 +5709,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 71,
-     "points": 8.5,
+     "pct": 70,
+     "points": 8.4,
      "max": 12,
      "pending": false
     },
@@ -5940,8 +5742,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Health/Wellness converts at 23% historically (15 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 60,
-   "prevRank": 65,
+   "rank": 58,
+   "prevRank": 60,
    "id": "1843523000072672017",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000072672017",
    "account": "Apex Service Partners (Atlantic South)",
@@ -5959,7 +5761,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 24,
+   "daysSinceActivity": 25,
    "lastActivity": "2026-11-18T13:17:40-06:00",
    "created": "2026-08-31T07:36:00-05:00",
    "phone": null,
@@ -5973,7 +5775,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 64.1,
+   "weighted": 64,
    "tier": "Silver",
    "grade": "B",
    "expected": 7339,
@@ -6006,8 +5808,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 73,
-     "points": 8.7,
+     "pct": 72,
+     "points": 8.6,
      "max": 12,
      "pending": false
     },
@@ -6039,8 +5841,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 61,
-   "prevRank": 66,
+   "rank": 59,
+   "prevRank": 61,
    "id": "1843523000059024823",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000059024823",
    "account": "Good Golly Garage Doors",
@@ -6058,7 +5860,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T10:41:01-06:00",
    "created": null,
    "phone": null,
@@ -6072,7 +5874,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 64.4,
+   "weighted": 64.2,
    "tier": "Silver",
    "grade": "B",
    "expected": 7146,
@@ -6105,8 +5907,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -6138,8 +5940,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Garage Door converts at 20% historically (29 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 62,
-   "prevRank": 67,
+   "rank": 60,
+   "prevRank": 62,
    "id": "1843523000071063027",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000071063027",
    "account": "Belfor Franchise Group",
@@ -6157,7 +5959,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:16-06:00",
    "created": "2026-08-07T14:40:00-05:00",
    "phone": null,
@@ -6171,7 +5973,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 63.7,
+   "weighted": 63.6,
    "tier": "Silver",
    "grade": "B",
    "expected": 6816,
@@ -6204,8 +6006,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -6237,8 +6039,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 63,
-   "prevRank": 68,
+   "rank": 61,
+   "prevRank": 63,
    "id": "1843523000058135581",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000058135581",
    "account": "HomeX Services Group",
@@ -6256,7 +6058,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:16-06:00",
    "created": null,
    "phone": null,
@@ -6270,7 +6072,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 63.7,
+   "weighted": 63.6,
    "tier": "Silver",
    "grade": "B",
    "expected": 6816,
@@ -6303,8 +6105,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -6336,8 +6138,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 64,
-   "prevRank": 69,
+   "rank": 62,
+   "prevRank": 64,
    "id": "1843523000066105019",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000066105019",
    "account": "Bacon Plumbing, Heating, Air and Electric",
@@ -6355,7 +6157,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T10:41:38-06:00",
    "created": "2026-06-08T11:16:00-05:00",
    "phone": null,
@@ -6369,7 +6171,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 63.9,
+   "weighted": 63.8,
    "tier": "Silver",
    "grade": "B",
    "expected": 6736,
@@ -6402,8 +6204,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -6435,8 +6237,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 65,
-   "prevRank": 70,
+   "rank": 63,
+   "prevRank": 65,
    "id": "1843523000078270016",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000078270016",
    "account": "Palmetto",
@@ -6454,7 +6256,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 8,
+   "daysSinceActivity": 9,
    "lastActivity": "2026-12-04T09:01:04-06:00",
    "created": "2026-11-09T09:54:00-06:00",
    "phone": null,
@@ -6468,7 +6270,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 64,
+   "weighted": 63.9,
    "tier": "Silver",
    "grade": "B",
    "expected": 6664,
@@ -6501,8 +6303,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 90,
-     "points": 10.8,
+     "pct": 89,
+     "points": 10.6,
      "max": 12,
      "pending": false
     },
@@ -6534,8 +6336,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 66,
-   "prevRank": 71,
+   "rank": 64,
+   "prevRank": 66,
    "id": "1843523000065014027",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000065014027",
    "account": "Canter Power Systems",
@@ -6553,7 +6355,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 8,
+   "daysSinceActivity": 9,
    "lastActivity": "2026-12-04T12:58:11-06:00",
    "created": "2026-05-22T10:05:00-05:00",
    "phone": null,
@@ -6567,7 +6369,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 64,
+   "weighted": 63.9,
    "tier": "Silver",
    "grade": "B",
    "expected": 6664,
@@ -6600,8 +6402,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 90,
-     "points": 10.8,
+     "pct": 89,
+     "points": 10.6,
      "max": 12,
      "pending": false
     },
@@ -6633,8 +6435,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 67,
-   "prevRank": 72,
+   "rank": 65,
+   "prevRank": 67,
    "id": "1843523000076440174",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000076440174",
    "account": "MJ Growth Partners",
@@ -6652,7 +6454,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:55:30-06:00",
    "created": "2026-10-20T12:58:00-05:00",
    "phone": null,
@@ -6666,7 +6468,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 64.2,
+   "weighted": 64.1,
    "tier": "Silver",
    "grade": "B",
    "expected": 6567,
@@ -6699,8 +6501,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -6732,8 +6534,8 @@
    "summary": "Ranked on sitting at Zoom Sat and 7 of 10 engagement signals present. Held back by lead source quality — LinkedIn leads convert at 21%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 68,
-   "prevRank": 73,
+   "rank": 66,
+   "prevRank": 68,
    "id": "1843523000068447085",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000068447085",
    "account": "Trades Holding Co., LLC",
@@ -6751,7 +6553,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 2,
+   "daysSinceActivity": 3,
    "lastActivity": "2026-12-10T09:56:27-06:00",
    "created": "2026-07-09T09:42:00-05:00",
    "phone": null,
@@ -6761,105 +6563,6 @@
     "topPriority": false,
     "warboard": false,
     "inTalks": true
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 64,
-   "weighted": 64.3,
-   "tier": "Silver",
-   "grade": "B",
-   "expected": 6567,
-   "engagementSignals": 6,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 86,
-     "points": 12,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 97,
-     "points": 11.7,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 40,
-     "points": 5.6,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 17,
-     "points": 1.7,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — LinkedIn leads convert at 21%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 69,
-   "prevRank": 74,
-   "id": "1843523000058814314",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000058814314",
-   "account": "Trivest Partners",
-   "contact": null,
-   "title": null,
-   "owner": "Travis French",
-   "ae": "Travis French",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Private Equity",
-   "source": "LinkedIn",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 50,
-   "daysSinceActivity": 3,
-   "lastActivity": "2026-12-09T12:57:28-06:00",
-   "created": null,
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": true,
-    "warboard": false,
-    "inTalks": false
    },
    "notes": null,
    "nextSteps": null,
@@ -6930,50 +6633,50 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — LinkedIn leads convert at 21%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 70,
-   "prevRank": 75,
-   "id": "1843523000057064859",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057064859",
-   "account": "Entegra",
+   "rank": 67,
+   "prevRank": 69,
+   "id": "1843523000058814314",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000058814314",
+   "account": "Trivest Partners",
    "contact": null,
    "title": null,
-   "owner": "Timothy Pinsel",
-   "ae": "Tim Pinsel",
+   "owner": "Travis French",
+   "ae": "Travis French",
    "bdr": null,
    "stage": "Zoom Sat",
-   "industry": "Other",
-   "source": "Referral",
+   "industry": "Private Equity",
+   "source": "LinkedIn",
    "entity": "Elite Call",
    "pipeline": "Leads Pipeline",
    "brand": "elitecall",
-   "estimate": 8000,
-   "estimateInferred": false,
+   "estimate": 12000,
+   "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 17,
-   "lastActivity": "2026-11-25T12:05:34-06:00",
+   "daysSinceActivity": 4,
+   "lastActivity": "2026-12-09T12:57:28-06:00",
    "created": null,
    "phone": null,
    "email": null,
    "website": null,
    "flags": {
-    "topPriority": false,
+    "topPriority": true,
     "warboard": false,
     "inTalks": false
    },
    "notes": null,
    "nextSteps": null,
    "score": 64,
-   "weighted": 63.6,
+   "weighted": 64,
    "tier": "Silver",
    "grade": "B",
-   "expected": 5633,
-   "engagementSignals": 2,
+   "expected": 6567,
+   "engagementSignals": 6,
    "components": [
     {
      "key": "revenue",
      "label": "Revenue potential",
-     "pct": 53,
-     "points": 11.7,
+     "pct": 64,
+     "points": 14,
      "max": 22,
      "pending": false
     },
@@ -6988,32 +6691,32 @@
     {
      "key": "engagement",
      "label": "Engagement depth",
-     "pct": 29,
-     "points": 4,
+     "pct": 86,
+     "points": 12,
      "max": 14,
      "pending": false
     },
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 95,
+     "points": 11.4,
      "max": 12,
      "pending": false
     },
     {
      "key": "industry",
      "label": "Industry fit",
-     "pct": 68,
-     "points": 9.5,
+     "pct": 40,
+     "points": 5.6,
      "max": 14,
      "pending": false
     },
     {
      "key": "source",
      "label": "Lead source quality",
-     "pct": 94,
-     "points": 9.4,
+     "pct": 17,
+     "points": 1.7,
      "max": 10,
      "pending": false
     },
@@ -7026,11 +6729,110 @@
      "pending": true
     }
    ],
-   "summary": "Ranked on sitting at Zoom Sat and a $8,000 first-campaign estimate. Held back by engagement depth — 2 of 10 engagement signals present. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — LinkedIn leads convert at 21%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 71,
-   "prevRank": 78,
+   "rank": 68,
+   "prevRank": 53,
+   "id": "1843523000057290786",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057290786",
+   "account": "USA Insulation",
+   "contact": null,
+   "title": null,
+   "owner": "Travis French",
+   "ae": "Travis French",
+   "bdr": null,
+   "stage": "Zoom Sat",
+   "industry": "Home Services",
+   "source": "Web Research",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 36000,
+   "estimateInferred": false,
+   "closingPct": 50,
+   "daysSinceActivity": 13,
+   "lastActivity": "2026-11-30T11:28:46-06:00",
+   "created": null,
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 63,
+   "weighted": 63.5,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 19993,
+   "engagementSignals": 3,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 92,
+     "points": 20.2,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 80,
+     "points": 14.4,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 43,
+     "points": 6,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 84,
+     "points": 10.1,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 33,
+     "points": 4.7,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 32,
+     "points": 3.2,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on a $36,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 69,
+   "prevRank": 71,
    "id": "1843523000057000772",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057000772",
    "account": "Guild Garage Group - Travis",
@@ -7048,7 +6850,7 @@
    "estimate": 20000,
    "estimateInferred": false,
    "closingPct": 30,
-   "daysSinceActivity": 4,
+   "daysSinceActivity": 5,
    "lastActivity": "2026-12-08T13:22:02-06:00",
    "created": null,
    "phone": null,
@@ -7062,7 +6864,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 62.9,
+   "weighted": 62.8,
    "tier": "Silver",
    "grade": "C+",
    "expected": 10946,
@@ -7095,8 +6897,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 95,
-     "points": 11.4,
+     "pct": 94,
+     "points": 11.2,
      "max": 12,
      "pending": false
     },
@@ -7128,8 +6930,8 @@
    "summary": "Ranked on a $20,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — LinkedIn leads convert at 21%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 72,
-   "prevRank": 79,
+   "rank": 70,
+   "prevRank": 72,
    "id": "1843523000056990341",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000056990341",
    "account": "Champions Group Holdings - Travis",
@@ -7147,7 +6949,7 @@
    "estimate": 20000,
    "estimateInferred": false,
    "closingPct": 70,
-   "daysSinceActivity": 9,
+   "daysSinceActivity": 10,
    "lastActivity": "2026-12-03T11:49:55-06:00",
    "created": null,
    "phone": null,
@@ -7161,7 +6963,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63,
+   "weighted": 62.9,
    "tier": "Silver",
    "grade": "C+",
    "expected": 10633,
@@ -7194,8 +6996,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 89,
-     "points": 10.6,
+     "pct": 88,
+     "points": 10.5,
      "max": 12,
      "pending": false
     },
@@ -7227,8 +7029,8 @@
    "summary": "Ranked on a $20,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — Cold Calls leads convert at 14%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 73,
-   "prevRank": 54,
+   "rank": 71,
+   "prevRank": 73,
    "id": "1843523000070530010",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000070530010",
    "account": "Dixie Electric, Plumbing & Air.",
@@ -7246,7 +7048,7 @@
    "estimate": 17000,
    "estimateInferred": false,
    "closingPct": 60,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T13:55:30-06:00",
    "created": "2026-08-03T11:12:00-05:00",
    "phone": null,
@@ -7260,7 +7062,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63.4,
+   "weighted": 63.3,
    "tier": "Silver",
    "grade": "C+",
    "expected": 9441,
@@ -7293,8 +7095,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -7326,8 +7128,8 @@
    "summary": "Ranked on a $17,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 74,
-   "prevRank": 58,
+   "rank": 72,
+   "prevRank": 74,
    "id": "1843523000073180011",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000073180011",
    "account": "Service Lion Plumbing Heating Air Electric",
@@ -7345,7 +7147,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 1,
+   "daysSinceActivity": 2,
    "lastActivity": "2026-12-11T16:13:52-06:00",
    "created": "2026-09-10T08:55:00-05:00",
    "phone": null,
@@ -7359,7 +7161,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63.4,
+   "weighted": 63.2,
    "tier": "Silver",
    "grade": "C+",
    "expected": 8151,
@@ -7392,8 +7194,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 99,
-     "points": 11.8,
+     "pct": 97,
+     "points": 11.7,
      "max": 12,
      "pending": false
     },
@@ -7425,8 +7227,8 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 75,
-   "prevRank": 59,
+   "rank": 73,
+   "prevRank": 75,
    "id": "1843523000057045487",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057045487",
    "account": "Trusted Home Service Partners",
@@ -7444,7 +7246,7 @@
    "estimate": 12000,
    "estimateInferred": false,
    "closingPct": 75,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T14:32:46-06:00",
    "created": null,
    "phone": null,
@@ -7458,7 +7260,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63.4,
+   "weighted": 63.3,
    "tier": "Silver",
    "grade": "C+",
    "expected": 8099,
@@ -7491,8 +7293,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -7524,27 +7326,27 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate. Held back by industry fit — Home Services converts at 31% historically (104 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 76,
-   "prevRank": 80,
-   "id": "1843523000057045683",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057045683",
-   "account": "United Plumbing",
+   "rank": 74,
+   "prevRank": 57,
+   "id": "1843523000057237359",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057237359",
+   "account": "Office Pride",
    "contact": null,
    "title": null,
-   "owner": "Mike Siemieniec",
-   "ae": "Mike Siemieniec",
+   "owner": "Timothy Pinsel",
+   "ae": "Tim Pinsel",
    "bdr": null,
-   "stage": "Pending Revenue",
-   "industry": "Home Services",
-   "source": "HSF 2024",
+   "stage": "Zoom Sat",
+   "industry": "Other",
+   "source": "Website - In House",
    "entity": "Elite Call",
    "pipeline": "Leads Pipeline",
    "brand": "elitecall",
    "estimate": 12000,
-   "estimateInferred": false,
-   "closingPct": 75,
-   "daysSinceActivity": 12,
-   "lastActivity": "2026-11-30T14:32:46-06:00",
+   "estimateInferred": true,
+   "closingPct": 50,
+   "daysSinceActivity": 13,
+   "lastActivity": "2026-11-30T10:40:21-06:00",
    "created": null,
    "phone": null,
    "email": null,
@@ -7557,11 +7359,11 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 62.5,
+   "weighted": 63.4,
    "tier": "Silver",
    "grade": "C+",
-   "expected": 7954,
-   "engagementSignals": 3,
+   "expected": 7967,
+   "engagementSignals": 2,
    "components": [
     {
      "key": "revenue",
@@ -7574,40 +7376,40 @@
     {
      "key": "stage",
      "label": "Pipeline stage",
-     "pct": 95,
-     "points": 17.1,
+     "pct": 80,
+     "points": 14.4,
      "max": 18,
      "pending": false
     },
     {
      "key": "engagement",
      "label": "Engagement depth",
-     "pct": 43,
-     "points": 6,
+     "pct": 29,
+     "points": 4,
      "max": 14,
      "pending": false
     },
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
     {
      "key": "industry",
      "label": "Industry fit",
-     "pct": 33,
-     "points": 4.7,
+     "pct": 68,
+     "points": 9.5,
      "max": 14,
      "pending": false
     },
     {
      "key": "source",
      "label": "Lead source quality",
-     "pct": 56,
-     "points": 5.6,
+     "pct": 64,
+     "points": 6.4,
      "max": 10,
      "pending": false
     },
@@ -7620,11 +7422,11 @@
      "pending": true
     }
    ],
-   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate. Held back by industry fit — Home Services converts at 31% historically (104 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 77,
-   "prevRank": 61,
+   "rank": 75,
+   "prevRank": 77,
    "id": "1843523000059733010",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000059733010",
    "account": "Profitability Partners Holdings, LLC",
@@ -7642,7 +7444,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 3,
+   "daysSinceActivity": 4,
    "lastActivity": "2026-12-09T15:31:58-06:00",
    "created": null,
    "phone": null,
@@ -7656,7 +7458,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63.5,
+   "weighted": 63.3,
    "tier": "Silver",
    "grade": "C+",
    "expected": 7762,
@@ -7689,8 +7491,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 96,
-     "points": 11.5,
+     "pct": 95,
+     "points": 11.4,
      "max": 12,
      "pending": false
     },
@@ -7722,8 +7524,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 78,
-   "prevRank": 81,
+   "rank": 76,
+   "prevRank": 78,
    "id": "1843523000073284011",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000073284011",
    "account": "Tempo Air",
@@ -7741,7 +7543,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T14:49:36-06:00",
    "created": "2026-09-11T09:26:00-05:00",
    "phone": null,
@@ -7755,7 +7557,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63.3,
+   "weighted": 63.1,
    "tier": "Silver",
    "grade": "C+",
    "expected": 7745,
@@ -7788,8 +7590,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -7821,8 +7623,8 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Vertical Track leads convert at 39%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 79,
-   "prevRank": 62,
+   "rank": 77,
+   "prevRank": 79,
    "id": "1843523000063657051",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000063657051",
    "account": "Jetson Home",
@@ -7840,7 +7642,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 3,
+   "daysSinceActivity": 4,
    "lastActivity": "2026-12-09T15:29:42-06:00",
    "created": "2026-05-04T10:48:00-05:00",
    "phone": null,
@@ -7854,7 +7656,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63.4,
+   "weighted": 63.2,
    "tier": "Silver",
    "grade": "C+",
    "expected": 7744,
@@ -7887,8 +7689,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 96,
-     "points": 11.5,
+     "pct": 95,
+     "points": 11.4,
      "max": 12,
      "pending": false
     },
@@ -7920,8 +7722,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 80,
-   "prevRank": 82,
+   "rank": 78,
+   "prevRank": 80,
    "id": "1843523000057049193",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057049193",
    "account": "Energy Store Consulting",
@@ -7939,7 +7741,7 @@
    "estimate": 12000,
    "estimateInferred": false,
    "closingPct": 90,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T14:32:46-06:00",
    "created": null,
    "phone": null,
@@ -7953,7 +7755,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 62.8,
+   "weighted": 62.6,
    "tier": "Silver",
    "grade": "C+",
    "expected": 7666,
@@ -7986,8 +7788,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -8019,206 +7821,8 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate. Held back by lead source quality — Client Referral leads convert at 36%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 81,
+   "rank": 79,
    "prevRank": 83,
-   "id": "1843523000068361021",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000068361021",
-   "account": "Harris",
-   "contact": null,
-   "title": null,
-   "owner": "Mike Siemieniec",
-   "ae": "Mike Siemieniec",
-   "bdr": null,
-   "stage": "Pending Revenue",
-   "industry": "HVAC",
-   "source": "Web Research",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 75,
-   "daysSinceActivity": 12,
-   "lastActivity": "2026-11-30T15:04:26-06:00",
-   "created": "2026-07-07T14:26:00-05:00",
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 63,
-   "weighted": 62.6,
-   "tier": "Silver",
-   "grade": "C+",
-   "expected": 7636,
-   "engagementSignals": 4,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 95,
-     "points": 17.1,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 57,
-     "points": 8,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 37,
-     "points": 5.1,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 32,
-     "points": 3.2,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 82,
-   "prevRank": 84,
-   "id": "1843523000059388025",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000059388025",
-   "account": "B&D Industries",
-   "contact": null,
-   "title": null,
-   "owner": "Mike Siemieniec",
-   "ae": "Mike Siemieniec",
-   "bdr": null,
-   "stage": "Pending Revenue",
-   "industry": "HVAC",
-   "source": "Web Research",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 75,
-   "daysSinceActivity": 12,
-   "lastActivity": "2026-11-30T15:17:25-06:00",
-   "created": null,
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 63,
-   "weighted": 62.6,
-   "tier": "Silver",
-   "grade": "C+",
-   "expected": 7636,
-   "engagementSignals": 4,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 95,
-     "points": 17.1,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 57,
-     "points": 8,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 37,
-     "points": 5.1,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 32,
-     "points": 3.2,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 83,
-   "prevRank": 85,
    "id": "1843523000080203011",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000080203011",
    "account": "AAA Electrical Services Heating And Air",
@@ -8236,7 +7840,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 1,
+   "daysSinceActivity": 2,
    "lastActivity": "2026-12-11T11:44:38-06:00",
    "created": "2026-12-02T08:26:00-06:00",
    "phone": null,
@@ -8250,7 +7854,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 62.7,
+   "weighted": 62.6,
    "tier": "Silver",
    "grade": "C+",
    "expected": 7578,
@@ -8283,8 +7887,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 99,
-     "points": 11.8,
+     "pct": 97,
+     "points": 11.7,
      "max": 12,
      "pending": false
     },
@@ -8316,8 +7920,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 84,
-   "prevRank": 86,
+   "rank": 80,
+   "prevRank": 84,
    "id": "1843523000062299408",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000062299408",
    "account": "Florida Energy Water & Air",
@@ -8335,7 +7939,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 75,
-   "daysSinceActivity": 4,
+   "daysSinceActivity": 5,
    "lastActivity": "2026-12-08T12:08:32-06:00",
    "created": null,
    "phone": null,
@@ -8349,7 +7953,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63.3,
+   "weighted": 63.2,
    "tier": "Silver",
    "grade": "C+",
    "expected": 7564,
@@ -8382,8 +7986,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 95,
-     "points": 11.4,
+     "pct": 94,
+     "points": 11.2,
      "max": 12,
      "pending": false
     },
@@ -8415,8 +8019,8 @@
    "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 85,
-   "prevRank": 88,
+   "rank": 81,
+   "prevRank": 85,
    "id": "1843523000057000298",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057000298",
    "account": "Elevate Franchise Brands",
@@ -8434,7 +8038,7 @@
    "estimate": 12000,
    "estimateInferred": false,
    "closingPct": 50,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:15-06:00",
    "created": null,
    "phone": null,
@@ -8448,7 +8052,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63,
+   "weighted": 62.8,
    "tier": "Silver",
    "grade": "C+",
    "expected": 7339,
@@ -8481,8 +8085,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -8514,8 +8118,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate. Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 86,
-   "prevRank": 89,
+   "rank": 82,
+   "prevRank": 86,
    "id": "1843523000072862080",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000072862080",
    "account": "Central Rock Gym",
@@ -8533,7 +8137,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 1,
+   "daysSinceActivity": 2,
    "lastActivity": "2026-12-11T13:29:00-06:00",
    "created": "2026-09-03T13:10:00-05:00",
    "phone": null,
@@ -8547,7 +8151,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63,
+   "weighted": 62.8,
    "tier": "Silver",
    "grade": "C+",
    "expected": 7288,
@@ -8580,8 +8184,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 99,
-     "points": 11.8,
+     "pct": 97,
+     "points": 11.7,
      "max": 12,
      "pending": false
     },
@@ -8613,107 +8217,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 87,
-   "prevRank": 90,
-   "id": "1843523000072862047",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000072862047",
-   "account": "D1 Training",
-   "contact": null,
-   "title": null,
-   "owner": "Kaden Randazzo",
-   "ae": "Kaden Randazo",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Gym",
-   "source": "Web Research",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 50,
-   "daysSinceActivity": 4,
-   "lastActivity": "2026-12-08T11:30:51-06:00",
-   "created": "2026-09-03T11:59:00-05:00",
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 63,
-   "weighted": 62.5,
-   "tier": "Silver",
-   "grade": "C+",
-   "expected": 7288,
-   "engagementSignals": 3,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 43,
-     "points": 6,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 95,
-     "points": 11.4,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 61,
-     "points": 8.6,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 32,
-     "points": 3.2,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 88,
-   "prevRank": 91,
+   "rank": 83,
+   "prevRank": 88,
    "id": "1843523000074894086",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000074894086",
    "account": "Nordic Energy",
@@ -8731,7 +8236,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 25,
+   "daysSinceActivity": 26,
    "lastActivity": "2026-11-17T16:00:42-06:00",
    "created": "2026-09-30T11:40:00-05:00",
    "phone": null,
@@ -8745,7 +8250,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63,
+   "weighted": 62.9,
    "tier": "Silver",
    "grade": "C+",
    "expected": 7188,
@@ -8778,8 +8283,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 72,
-     "points": 8.6,
+     "pct": 71,
+     "points": 8.5,
      "max": 12,
      "pending": false
     },
@@ -8811,8 +8316,8 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by industry fit — Home Services converts at 31% historically (104 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 89,
-   "prevRank": 94,
+   "rank": 84,
+   "prevRank": 89,
    "id": "1843523000057711026",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057711026",
    "account": "CertainPath",
@@ -8830,7 +8335,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 4,
+   "daysSinceActivity": 5,
    "lastActivity": "2026-12-08T09:41:59-06:00",
    "created": null,
    "phone": null,
@@ -8844,10 +8349,208 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 63.2,
+   "weighted": 63,
    "tier": "Silver",
    "grade": "C+",
    "expected": 6755,
+   "engagementSignals": 5,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 80,
+     "points": 14.4,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 71,
+     "points": 10,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 94,
+     "points": 11.2,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 37,
+     "points": 5.2,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 32,
+     "points": 3.2,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 85,
+   "prevRank": 90,
+   "id": "1843523000079137047",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000079137047",
+   "account": "Schwickert’s Tecta America",
+   "contact": null,
+   "title": null,
+   "owner": "Kaden Randazzo",
+   "ae": "Kaden Randazo",
+   "bdr": null,
+   "stage": "Zoom Sat",
+   "industry": "Home Services",
+   "source": "Web Research",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 60,
+   "daysSinceActivity": 2,
+   "lastActivity": "2026-12-11T12:09:29-06:00",
+   "created": "2026-11-19T09:51:00-06:00",
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 63,
+   "weighted": 62.9,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 6664,
+   "engagementSignals": 5,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 80,
+     "points": 14.4,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 71,
+     "points": 10,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 97,
+     "points": 11.7,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 33,
+     "points": 4.7,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 32,
+     "points": 3.2,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 86,
+   "prevRank": 91,
+   "id": "1843523000074911019",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000074911019",
+   "account": "CINFAB",
+   "contact": null,
+   "title": null,
+   "owner": "Kaden Randazzo",
+   "ae": "Kaden Randazo",
+   "bdr": null,
+   "stage": "Zoom Sat",
+   "industry": "Home Services",
+   "source": "Web Research",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 60,
+   "daysSinceActivity": 4,
+   "lastActivity": "2026-12-09T11:07:27-06:00",
+   "created": "2026-09-30T11:06:00-05:00",
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 63,
+   "weighted": 62.6,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 6664,
    "engagementSignals": 5,
    "components": [
     {
@@ -8885,8 +8588,305 @@
     {
      "key": "industry",
      "label": "Industry fit",
-     "pct": 37,
-     "points": 5.2,
+     "pct": 33,
+     "points": 4.7,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 32,
+     "points": 3.2,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 87,
+   "prevRank": 92,
+   "id": "1843523000072449044",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000072449044",
+   "account": "Zippy Shell",
+   "contact": null,
+   "title": null,
+   "owner": "Travis French",
+   "ae": "Travis French",
+   "bdr": null,
+   "stage": "Zoom Sat",
+   "industry": "Home Services",
+   "source": "Web Research",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 50,
+   "daysSinceActivity": 18,
+   "lastActivity": "2026-11-25T12:06:16-06:00",
+   "created": "2026-08-26T10:28:00-05:00",
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": true
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 63,
+   "weighted": 62.7,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 6664,
+   "engagementSignals": 6,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 80,
+     "points": 14.4,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 86,
+     "points": 12,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 79,
+     "points": 9.4,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 33,
+     "points": 4.7,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 32,
+     "points": 3.2,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 88,
+   "prevRank": 93,
+   "id": "1843523000071751300",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000071751300",
+   "account": "ALL MY SONS MOVING & STORAGE",
+   "contact": null,
+   "title": null,
+   "owner": "Travis French",
+   "ae": "Travis French",
+   "bdr": null,
+   "stage": "Zoom Sat",
+   "industry": "Home Services",
+   "source": "Web Research",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 50,
+   "daysSinceActivity": 18,
+   "lastActivity": "2026-11-25T12:06:16-06:00",
+   "created": "2026-08-17T15:56:00-05:00",
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": true
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 63,
+   "weighted": 62.7,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 6664,
+   "engagementSignals": 6,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 80,
+     "points": 14.4,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 86,
+     "points": 12,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 79,
+     "points": 9.4,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 33,
+     "points": 4.7,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 32,
+     "points": 3.2,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 89,
+   "prevRank": 94,
+   "id": "1843523000068323030",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000068323030",
+   "account": "Davenport Energy, Inc.",
+   "contact": null,
+   "title": null,
+   "owner": "Travis French",
+   "ae": "Travis French",
+   "bdr": null,
+   "stage": "Zoom Sat",
+   "industry": "Home Services",
+   "source": "Web Research",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 50,
+   "daysSinceActivity": 18,
+   "lastActivity": "2026-11-25T12:06:16-06:00",
+   "created": "2026-07-07T14:59:00-05:00",
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": true,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 63,
+   "weighted": 62.7,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 6664,
+   "engagementSignals": 6,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 80,
+     "points": 14.4,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 86,
+     "points": 12,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 79,
+     "points": 9.4,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 33,
+     "points": 4.7,
      "max": 14,
      "pending": false
     },
@@ -8912,501 +8912,6 @@
   {
    "rank": 90,
    "prevRank": 95,
-   "id": "1843523000079137047",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000079137047",
-   "account": "Schwickert’s Tecta America",
-   "contact": null,
-   "title": null,
-   "owner": "Kaden Randazzo",
-   "ae": "Kaden Randazo",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Home Services",
-   "source": "Web Research",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 60,
-   "daysSinceActivity": 1,
-   "lastActivity": "2026-12-11T12:09:29-06:00",
-   "created": "2026-11-19T09:51:00-06:00",
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 63,
-   "weighted": 63.1,
-   "tier": "Silver",
-   "grade": "C+",
-   "expected": 6664,
-   "engagementSignals": 5,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 71,
-     "points": 10,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 99,
-     "points": 11.8,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 33,
-     "points": 4.7,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 32,
-     "points": 3.2,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 91,
-   "prevRank": 96,
-   "id": "1843523000074911019",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000074911019",
-   "account": "CINFAB",
-   "contact": null,
-   "title": null,
-   "owner": "Kaden Randazzo",
-   "ae": "Kaden Randazo",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Home Services",
-   "source": "Web Research",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 60,
-   "daysSinceActivity": 3,
-   "lastActivity": "2026-12-09T11:07:27-06:00",
-   "created": "2026-09-30T11:06:00-05:00",
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 63,
-   "weighted": 62.8,
-   "tier": "Silver",
-   "grade": "C+",
-   "expected": 6664,
-   "engagementSignals": 5,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 71,
-     "points": 10,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 96,
-     "points": 11.5,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 33,
-     "points": 4.7,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 32,
-     "points": 3.2,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 92,
-   "prevRank": 97,
-   "id": "1843523000072449044",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000072449044",
-   "account": "Zippy Shell",
-   "contact": null,
-   "title": null,
-   "owner": "Travis French",
-   "ae": "Travis French",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Home Services",
-   "source": "Web Research",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 50,
-   "daysSinceActivity": 17,
-   "lastActivity": "2026-11-25T12:06:16-06:00",
-   "created": "2026-08-26T10:28:00-05:00",
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": true
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 63,
-   "weighted": 62.8,
-   "tier": "Silver",
-   "grade": "C+",
-   "expected": 6664,
-   "engagementSignals": 6,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 86,
-     "points": 12,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 33,
-     "points": 4.7,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 32,
-     "points": 3.2,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 93,
-   "prevRank": 98,
-   "id": "1843523000071751300",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000071751300",
-   "account": "ALL MY SONS MOVING & STORAGE",
-   "contact": null,
-   "title": null,
-   "owner": "Travis French",
-   "ae": "Travis French",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Home Services",
-   "source": "Web Research",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 50,
-   "daysSinceActivity": 17,
-   "lastActivity": "2026-11-25T12:06:16-06:00",
-   "created": "2026-08-17T15:56:00-05:00",
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": false,
-    "inTalks": true
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 63,
-   "weighted": 62.8,
-   "tier": "Silver",
-   "grade": "C+",
-   "expected": 6664,
-   "engagementSignals": 6,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 86,
-     "points": 12,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 33,
-     "points": 4.7,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 32,
-     "points": 3.2,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 94,
-   "prevRank": 99,
-   "id": "1843523000068323030",
-   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000068323030",
-   "account": "Davenport Energy, Inc.",
-   "contact": null,
-   "title": null,
-   "owner": "Travis French",
-   "ae": "Travis French",
-   "bdr": null,
-   "stage": "Zoom Sat",
-   "industry": "Home Services",
-   "source": "Web Research",
-   "entity": "Elite Call",
-   "pipeline": "Leads Pipeline",
-   "brand": "elitecall",
-   "estimate": 12000,
-   "estimateInferred": true,
-   "closingPct": 50,
-   "daysSinceActivity": 17,
-   "lastActivity": "2026-11-25T12:06:16-06:00",
-   "created": "2026-07-07T14:59:00-05:00",
-   "phone": null,
-   "email": null,
-   "website": null,
-   "flags": {
-    "topPriority": false,
-    "warboard": true,
-    "inTalks": false
-   },
-   "notes": null,
-   "nextSteps": null,
-   "score": 63,
-   "weighted": 62.8,
-   "tier": "Silver",
-   "grade": "C+",
-   "expected": 6664,
-   "engagementSignals": 6,
-   "components": [
-    {
-     "key": "revenue",
-     "label": "Revenue potential",
-     "pct": 64,
-     "points": 14,
-     "max": 22,
-     "pending": false
-    },
-    {
-     "key": "stage",
-     "label": "Pipeline stage",
-     "pct": 80,
-     "points": 14.4,
-     "max": 18,
-     "pending": false
-    },
-    {
-     "key": "engagement",
-     "label": "Engagement depth",
-     "pct": 86,
-     "points": 12,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "recency",
-     "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
-     "max": 12,
-     "pending": false
-    },
-    {
-     "key": "industry",
-     "label": "Industry fit",
-     "pct": 33,
-     "points": 4.7,
-     "max": 14,
-     "pending": false
-    },
-    {
-     "key": "source",
-     "label": "Lead source quality",
-     "pct": 32,
-     "points": 3.2,
-     "max": 10,
-     "pending": false
-    },
-    {
-     "key": "calls",
-     "label": "Call intelligence",
-     "pct": 50,
-     "points": 5,
-     "max": 10,
-     "pending": true
-    }
-   ],
-   "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — Web Research leads convert at 32%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
-  },
-  {
-   "rank": 95,
-   "prevRank": 100,
    "id": "1843523000057723718",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057723718",
    "account": "Rotunda Capital Partners",
@@ -9424,7 +8929,7 @@
    "estimate": 12000,
    "estimateInferred": true,
    "closingPct": 50,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T10:41:00-06:00",
    "created": null,
    "phone": null,
@@ -9438,7 +8943,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 62.9,
+   "weighted": 62.7,
    "tier": "Silver",
    "grade": "C+",
    "expected": 6567,
@@ -9471,8 +8976,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -9504,8 +9009,107 @@
    "summary": "Ranked on sitting at Zoom Sat and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by lead source quality — LinkedIn leads convert at 21%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 96,
-   "prevRank": 140,
+   "rank": 91,
+   "prevRank": 70,
+   "id": "1843523000057064859",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057064859",
+   "account": "Entegra",
+   "contact": null,
+   "title": null,
+   "owner": "Timothy Pinsel",
+   "ae": "Tim Pinsel",
+   "bdr": null,
+   "stage": "Zoom Sat",
+   "industry": "Other",
+   "source": "Referral",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 8000,
+   "estimateInferred": false,
+   "closingPct": 50,
+   "daysSinceActivity": 18,
+   "lastActivity": "2026-11-25T12:05:34-06:00",
+   "created": null,
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 63,
+   "weighted": 63.4,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 5633,
+   "engagementSignals": 2,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 53,
+     "points": 11.7,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 80,
+     "points": 14.4,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 29,
+     "points": 4,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 79,
+     "points": 9.4,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 68,
+     "points": 9.5,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 94,
+     "points": 9.4,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Zoom Sat and a $8,000 first-campaign estimate. Held back by engagement depth — 2 of 10 engagement signals present. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 92,
+   "prevRank": 96,
    "id": "1843523000057060211",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057060211",
    "account": "Burrage Roofing",
@@ -9523,7 +9127,7 @@
    "estimate": 7500,
    "estimateInferred": false,
    "closingPct": 50,
-   "daysSinceActivity": 12,
+   "daysSinceActivity": 13,
    "lastActivity": "2026-11-30T14:29:49-06:00",
    "created": null,
    "phone": null,
@@ -9537,7 +9141,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 63,
-   "weighted": 62.8,
+   "weighted": 62.6,
    "tier": "Silver",
    "grade": "C+",
    "expected": 4751,
@@ -9570,8 +9174,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 85,
-     "points": 10.2,
+     "pct": 84,
+     "points": 10.1,
      "max": 12,
      "pending": false
     },
@@ -9603,8 +9207,8 @@
    "summary": "Ranked on sitting at Zoom Sat and Roofing Residential converts at 69% historically (212 closed records). Held back by lead source quality — Cold Calls leads convert at 14%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 97,
-   "prevRank": 76,
+   "rank": 93,
+   "prevRank": 97,
    "id": "1843523000005058025",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000005058025",
    "account": "Indy Roof Company",
@@ -9622,7 +9226,7 @@
    "estimate": 45750,
    "estimateInferred": false,
    "closingPct": 100,
-   "daysSinceActivity": 100,
+   "daysSinceActivity": 101,
    "lastActivity": "2026-09-04T08:54:21-05:00",
    "created": null,
    "phone": null,
@@ -9636,7 +9240,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 62,
-   "weighted": 62.5,
+   "weighted": 62.4,
    "tier": "Silver",
    "grade": "C+",
    "expected": 27109,
@@ -9670,7 +9274,7 @@
      "key": "recency",
      "label": "Recency of contact",
      "pct": 26,
-     "points": 3.2,
+     "points": 3.1,
      "max": 12,
      "pending": false
     },
@@ -9699,11 +9303,11 @@
      "pending": true
     }
    ],
-   "summary": "Ranked on a $45,750 first-campaign estimate and Roofing Residential converts at 69% historically (212 closed records). Held back by engagement depth — 1 of 10 engagement signals present. No activity in 100 days; re-engagement required before this decays further. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+   "summary": "Ranked on a $45,750 first-campaign estimate and Roofing Residential converts at 69% historically (212 closed records). Held back by engagement depth — 1 of 10 engagement signals present. No activity in 101 days; re-engagement required before this decays further. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 98,
-   "prevRank": 77,
+   "rank": 94,
+   "prevRank": 98,
    "id": "1843523000057035937",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057035937",
    "account": "The Boyd Group, Inc.",
@@ -9721,7 +9325,7 @@
    "estimate": 25000,
    "estimateInferred": false,
    "closingPct": 40,
-   "daysSinceActivity": 10,
+   "daysSinceActivity": 11,
    "lastActivity": "2026-12-02T15:42:29-06:00",
    "created": null,
    "phone": null,
@@ -9735,7 +9339,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 62,
-   "weighted": 62.4,
+   "weighted": 62.3,
    "tier": "Silver",
    "grade": "C+",
    "expected": 13376,
@@ -9768,8 +9372,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 88,
-     "points": 10.5,
+     "pct": 86,
+     "points": 10.4,
      "max": 12,
      "pending": false
     },
@@ -9801,8 +9405,8 @@
    "summary": "Ranked on a $25,000 first-campaign estimate and sitting at Zoom Sat. Held back by lead source quality — Cold Calls leads convert at 14%. Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 99,
-   "prevRank": 140,
+   "rank": 95,
+   "prevRank": 99,
    "id": "1843523000057024096",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057024096",
    "account": "Window World",
@@ -9820,7 +9424,7 @@
    "estimate": 20000,
    "estimateInferred": false,
    "closingPct": 40,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:15-06:00",
    "created": null,
    "phone": null,
@@ -9834,7 +9438,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 62,
-   "weighted": 61.7,
+   "weighted": 61.6,
    "tier": "Silver",
    "grade": "C+",
    "expected": 11881,
@@ -9867,8 +9471,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -9900,8 +9504,8 @@
    "summary": "Ranked on sitting at Pending Revenue and a $20,000 first-campaign estimate. Held back by lead source quality — Cold Calls leads convert at 14%. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   },
   {
-   "rank": 100,
-   "prevRank": 140,
+   "rank": 96,
+   "prevRank": 100,
    "id": "1843523000056990845",
    "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000056990845",
    "account": "Any Hour Group",
@@ -9919,7 +9523,7 @@
    "estimate": 20000,
    "estimateInferred": false,
    "closingPct": 40,
-   "daysSinceActivity": 17,
+   "daysSinceActivity": 18,
    "lastActivity": "2026-11-25T12:06:15-06:00",
    "created": null,
    "phone": null,
@@ -9933,7 +9537,7 @@
    "notes": null,
    "nextSteps": null,
    "score": 62,
-   "weighted": 62,
+   "weighted": 61.9,
    "tier": "Silver",
    "grade": "C+",
    "expected": 11749,
@@ -9966,8 +9570,8 @@
     {
      "key": "recency",
      "label": "Recency of contact",
-     "pct": 80,
-     "points": 9.6,
+     "pct": 79,
+     "points": 9.4,
      "max": 12,
      "pending": false
     },
@@ -9997,6 +9601,402 @@
     }
    ],
    "summary": "Ranked on a $20,000 first-campaign estimate and sitting at Zoom Sat. Held back by industry fit — Private Equity converts at 35% historically (13 closed records). Demo already sat — the next move is a proposal, not another call. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 97,
+   "prevRank": 140,
+   "id": "1843523000065410011",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000065410011",
+   "account": "Mosaic Roofing Company",
+   "contact": null,
+   "title": null,
+   "owner": "Mike Siemieniec",
+   "ae": "Mike Siemieniec",
+   "bdr": null,
+   "stage": "Pending Revenue",
+   "industry": "Roofing Commercial",
+   "source": "Referral",
+   "entity": "Hail 911",
+   "pipeline": "Leads Pipeline",
+   "brand": "hail911",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 75,
+   "daysSinceActivity": 200,
+   "lastActivity": "2026-05-28T09:10:48-05:00",
+   "created": "2026-05-28T09:10:00-05:00",
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 62,
+   "weighted": 62.4,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 9128,
+   "engagementSignals": 4,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 95,
+     "points": 17.1,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 57,
+     "points": 8,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 7,
+     "points": 0.8,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 58,
+     "points": 8.2,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 94,
+     "points": 9.4,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by recency of contact — last touched 200 days ago. No activity in 200 days; re-engagement required before this decays further. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 98,
+   "prevRank": 140,
+   "id": "1843523000059028013",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000059028013",
+   "account": "911 Drain Lines and Plumbing",
+   "contact": null,
+   "title": null,
+   "owner": "Timothy Pinsel",
+   "ae": "Tim Pinsel",
+   "bdr": null,
+   "stage": "Pending Revenue",
+   "industry": "HVAC",
+   "source": "Website - In House",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 75,
+   "daysSinceActivity": 13,
+   "lastActivity": "2026-11-30T13:37:40-06:00",
+   "created": null,
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 62,
+   "weighted": 61.7,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 8160,
+   "engagementSignals": 2,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 95,
+     "points": 17.1,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 29,
+     "points": 4,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 84,
+     "points": 10.1,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 37,
+     "points": 5.1,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 64,
+     "points": 6.4,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 99,
+   "prevRank": 140,
+   "id": "1843523000058978045",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000058978045",
+   "account": "Swift Air Conditioning LLC",
+   "contact": null,
+   "title": null,
+   "owner": "Timothy Pinsel",
+   "ae": "Tim Pinsel",
+   "bdr": null,
+   "stage": "Pending Revenue",
+   "industry": "HVAC",
+   "source": "Website - In House",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": true,
+   "closingPct": 75,
+   "daysSinceActivity": 13,
+   "lastActivity": "2026-11-30T13:38:18-06:00",
+   "created": null,
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 62,
+   "weighted": 61.7,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 8160,
+   "engagementSignals": 2,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 95,
+     "points": 17.1,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 29,
+     "points": 4,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 84,
+     "points": 10.1,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 37,
+     "points": 5.1,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 64,
+     "points": 6.4,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate (inferred from category median — no estimate on record). Held back by engagement depth — 2 of 10 engagement signals present. Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
+  },
+  {
+   "rank": 100,
+   "prevRank": 76,
+   "id": "1843523000057045683",
+   "zohoUrl": "https://crm.zoho.com/crm/tab/Deals/1843523000057045683",
+   "account": "United Plumbing",
+   "contact": null,
+   "title": null,
+   "owner": "Mike Siemieniec",
+   "ae": "Mike Siemieniec",
+   "bdr": null,
+   "stage": "Pending Revenue",
+   "industry": "Home Services",
+   "source": "HSF 2024",
+   "entity": "Elite Call",
+   "pipeline": "Leads Pipeline",
+   "brand": "elitecall",
+   "estimate": 12000,
+   "estimateInferred": false,
+   "closingPct": 75,
+   "daysSinceActivity": 13,
+   "lastActivity": "2026-11-30T14:32:46-06:00",
+   "created": null,
+   "phone": null,
+   "email": null,
+   "website": null,
+   "flags": {
+    "topPriority": false,
+    "warboard": false,
+    "inTalks": false
+   },
+   "notes": null,
+   "nextSteps": null,
+   "score": 62,
+   "weighted": 62.4,
+   "tier": "Silver",
+   "grade": "C+",
+   "expected": 7954,
+   "engagementSignals": 3,
+   "components": [
+    {
+     "key": "revenue",
+     "label": "Revenue potential",
+     "pct": 64,
+     "points": 14,
+     "max": 22,
+     "pending": false
+    },
+    {
+     "key": "stage",
+     "label": "Pipeline stage",
+     "pct": 95,
+     "points": 17.1,
+     "max": 18,
+     "pending": false
+    },
+    {
+     "key": "engagement",
+     "label": "Engagement depth",
+     "pct": 43,
+     "points": 6,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "recency",
+     "label": "Recency of contact",
+     "pct": 84,
+     "points": 10.1,
+     "max": 12,
+     "pending": false
+    },
+    {
+     "key": "industry",
+     "label": "Industry fit",
+     "pct": 33,
+     "points": 4.7,
+     "max": 14,
+     "pending": false
+    },
+    {
+     "key": "source",
+     "label": "Lead source quality",
+     "pct": 56,
+     "points": 5.6,
+     "max": 10,
+     "pending": false
+    },
+    {
+     "key": "calls",
+     "label": "Call intelligence",
+     "pct": 50,
+     "points": 5,
+     "max": 10,
+     "pending": true
+    }
+   ],
+   "summary": "Ranked on sitting at Pending Revenue and a $12,000 first-campaign estimate. Held back by industry fit — Home Services converts at 31% historically (104 closed records). Revenue pending — chase paperwork, not persuasion. Call intelligence is not yet scored; the Trellus transcript component holds a neutral 5 of 10 until that feed is connected."
   }
  ],
  "redacted": [
