@@ -44,52 +44,52 @@
    "account": "Enercare"
   },
   {
-   "id": "1843523000057220686",
+   "id": "1843523000080994206",
    "rank": 8,
+   "score": 71,
+   "account": "mSupply"
+  },
+  {
+   "id": "1843523000057220686",
+   "rank": 9,
    "score": 70,
    "account": "Neighborly® - Tim"
   },
   {
+   "id": "1843523000072459060",
+   "rank": 10,
+   "score": 70,
+   "account": "John Beal Roofing"
+  },
+  {
    "id": "1843523000075313112",
-   "rank": 9,
+   "rank": 11,
    "score": 70,
    "account": "Trinity Hunt Partners"
   },
   {
    "id": "1843523000062330147",
-   "rank": 10,
+   "rank": 12,
    "score": 70,
    "account": "Creative Service Partners"
   },
   {
    "id": "1843523000063559238",
-   "rank": 11,
+   "rank": 13,
    "score": 70,
    "account": "Yarbrough and Sons"
   },
   {
    "id": "1843523000061328771",
-   "rank": 12,
+   "rank": 14,
    "score": 69,
    "account": "HydroGenesis"
   },
   {
-   "id": "1843523000072459060",
-   "rank": 13,
-   "score": 69,
-   "account": "John Beal Roofing"
-  },
-  {
    "id": "1843523000061082037",
-   "rank": 14,
-   "score": 69,
-   "account": "AirWorks Solutions"
-  },
-  {
-   "id": "1843523000061519214",
    "rank": 15,
    "score": 69,
-   "account": "Half Moon Plumbing & Electrical"
+   "account": "AirWorks Solutions"
   },
   {
    "id": "1843523000058685072",
@@ -98,52 +98,52 @@
    "account": "USA Proflow Plumbing"
   },
   {
-   "id": "1843523000070048016",
+   "id": "1843523000061519214",
    "rank": 17,
+   "score": 69,
+   "account": "Half Moon Plumbing & Electrical"
+  },
+  {
+   "id": "1843523000070048016",
+   "rank": 18,
    "score": 68,
    "account": "Apex satx"
   },
   {
    "id": "1843523000063441145",
-   "rank": 18,
+   "rank": 19,
    "score": 68,
    "account": "Kaulig Companies"
   },
   {
    "id": "1843523000059152407",
-   "rank": 19,
+   "rank": 20,
    "score": 68,
    "account": "Cam Collective"
   },
   {
    "id": "1843523000080037028",
-   "rank": 20,
+   "rank": 21,
    "score": 68,
    "account": "1st Choice Heating & Cooling"
   },
   {
    "id": "1843523000058814071",
-   "rank": 21,
+   "rank": 22,
    "score": 68,
    "account": "Dustin's Plumbing, Heating and A/C Repair"
   },
   {
    "id": "1843523000073242224",
-   "rank": 22,
+   "rank": 23,
    "score": 68,
    "account": "Marr's Heating, AC, Plumbing and Electrical"
   },
   {
    "id": "1843523000057238412",
-   "rank": 23,
-   "score": 67,
-   "account": "Guthrie and Sons"
-  },
-  {
-   "id": "1843523000057324100",
    "rank": 24,
    "score": 67,
-   "account": "Schneller & Knochelmann"
+   "account": "Guthrie and Sons"
   },
   {
    "id": "1843523000077505360",
@@ -182,22 +182,22 @@
    "account": "Deer Valley Plumbing"
   },
   {
-   "id": "1843523000080994206",
-   "rank": 31,
-   "score": 67,
-   "account": "mSupply"
-  },
-  {
    "id": "1843523000080855017",
-   "rank": 32,
+   "rank": 31,
    "score": 67,
    "account": "Superstition Plumbing"
   },
   {
    "id": "1843523000057059326",
-   "rank": 33,
+   "rank": 32,
    "score": 67,
    "account": "Blue Jay Roofing"
+  },
+  {
+   "id": "1843523000057324100",
+   "rank": 33,
+   "score": 66,
+   "account": "Schneller & Knochelmann"
   },
   {
    "id": "1843523000059924139",
@@ -212,118 +212,118 @@
    "account": "Healthtrax Fitness & Wellness"
   },
   {
-   "id": "1843523000080203011",
-   "rank": 36,
-   "score": 66,
-   "account": "AAA Electrical Services Heating And Air"
-  },
-  {
    "id": "1843523000073057011",
-   "rank": 37,
+   "rank": 36,
    "score": 66,
    "account": "Sila Services"
   },
   {
    "id": "1843523000069455059",
-   "rank": 38,
+   "rank": 37,
    "score": 66,
    "account": "Renovus Capital Partners"
   },
   {
    "id": "1843523000080169094",
-   "rank": 39,
+   "rank": 38,
    "score": 66,
    "account": "ICE Cooling"
   },
   {
    "id": "1843523000068447113",
-   "rank": 40,
+   "rank": 39,
    "score": 66,
    "account": "Galaxy Service Partners / Guild Garage Group"
   },
   {
    "id": "1843523000070307055",
-   "rank": 41,
+   "rank": 40,
    "score": 66,
    "account": "Paragon Heating, Cooling, and Tankless Inc."
   },
   {
    "id": "1843523000059024823",
-   "rank": 42,
+   "rank": 41,
    "score": 66,
    "account": "Good Golly Garage Doors"
   },
   {
    "id": "1843523000080770127",
-   "rank": 43,
+   "rank": 42,
    "score": 66,
    "account": "Apex Service Partners - Mountain Region"
   },
   {
    "id": "1843523000069427141",
-   "rank": 44,
+   "rank": 43,
    "score": 65,
    "account": "Guardian Dentistry Partners"
   },
   {
    "id": "1843523000057045942",
-   "rank": 45,
+   "rank": 44,
    "score": 65,
    "account": "United Comfort Group"
   },
   {
    "id": "1843523000079681532",
-   "rank": 46,
+   "rank": 45,
    "score": 65,
    "account": "Wilson Plumbing/Eco Air Conditioning"
   },
   {
    "id": "1843523000072287074",
-   "rank": 47,
+   "rank": 46,
    "score": 65,
    "account": "A-Star Air Conditioning and Plumbing"
   },
   {
    "id": "1843523000063176024",
-   "rank": 48,
+   "rank": 47,
    "score": 65,
    "account": "Freedom Restoration and Remodeling"
   },
   {
-   "id": "1843523000068513011",
-   "rank": 49,
+   "id": "1843523000080203011",
+   "rank": 48,
    "score": 65,
-   "account": "Durable Roofing"
+   "account": "AAA Electrical Services Heating And Air"
   },
   {
    "id": "1843523000073284011",
-   "rank": 50,
+   "rank": 49,
    "score": 65,
    "account": "Tempo Air"
   },
   {
    "id": "1843523000057045971",
-   "rank": 51,
+   "rank": 50,
    "score": 65,
    "account": "Lakeshore Builders Restoration - mike"
   },
   {
    "id": "1843523000077207047",
-   "rank": 52,
+   "rank": 51,
    "score": 65,
    "account": "College Hunks"
   },
   {
    "id": "1843523000060153006",
-   "rank": 53,
+   "rank": 52,
    "score": 65,
    "account": "Revive Roofing"
   },
   {
    "id": "1843523000072449044",
-   "rank": 54,
+   "rank": 53,
    "score": 65,
    "account": "Zippy Shell"
+  },
+  {
+   "id": "1843523000071751300",
+   "rank": 54,
+   "score": 65,
+   "account": "ALL MY SONS MOVING & STORAGE"
   },
   {
    "id": "1843523000068323030",
@@ -332,274 +332,274 @@
    "account": "Davenport Energy, Inc."
   },
   {
-   "id": "1843523000058814314",
+   "id": "1843523000068447085",
    "rank": 56,
    "score": 65,
-   "account": "Trivest Partners"
-  },
-  {
-   "id": "1843523000057723718",
-   "rank": 57,
-   "score": 65,
-   "account": "Rotunda Capital Partners"
+   "account": "Trades Holding Co., LLC"
   },
   {
    "id": "1843523000079672144",
-   "rank": 58,
+   "rank": 57,
    "score": 65,
    "account": "Talent on Tap"
   },
   {
    "id": "1843523000058874006",
-   "rank": 59,
+   "rank": 58,
    "score": 65,
    "account": "Solar Bear"
   },
   {
    "id": "1843523000057180561",
-   "rank": 60,
+   "rank": 59,
    "score": 64,
    "account": "Astound Broadband"
   },
   {
    "id": "1843523000057180675",
-   "rank": 61,
+   "rank": 60,
    "score": 64,
    "account": "TXU Energy/Vistra Corp"
   },
   {
    "id": "1843523000057270578",
-   "rank": 62,
+   "rank": 61,
    "score": 64,
    "account": "Vivint"
   },
   {
    "id": "1843523000063441197",
-   "rank": 63,
+   "rank": 62,
    "score": 64,
    "account": "True Pros"
   },
   {
    "id": "1843523000063099034",
-   "rank": 64,
+   "rank": 63,
    "score": 64,
    "account": "ACTEXAS"
   },
   {
    "id": "1843523000077301091",
-   "rank": 65,
+   "rank": 64,
    "score": 64,
    "account": "Peachtree Restorations"
   },
   {
-   "id": "1843523000073180011",
-   "rank": 66,
+   "id": "1843523000068513011",
+   "rank": 65,
    "score": 64,
-   "account": "Service Lion Plumbing Heating Air Electric"
+   "account": "Durable Roofing"
   },
   {
    "id": "1843523000059733010",
-   "rank": 67,
+   "rank": 66,
    "score": 64,
    "account": "Profitability Partners Holdings, LLC"
   },
   {
    "id": "1843523000063657051",
-   "rank": 68,
+   "rank": 67,
    "score": 64,
    "account": "Jetson Home"
   },
   {
-   "id": "1843523000080793011",
-   "rank": 69,
-   "score": 64,
-   "account": "Lane Associates"
-  },
-  {
    "id": "1843523000062299408",
-   "rank": 70,
+   "rank": 68,
    "score": 64,
    "account": "Florida Energy Water & Air"
   },
   {
    "id": "1843523000073198013",
-   "rank": 71,
+   "rank": 69,
    "score": 64,
    "account": "Fyzical (Tim + Travis)"
   },
   {
    "id": "1843523000072672017",
-   "rank": 72,
+   "rank": 70,
    "score": 64,
    "account": "Apex Service Partners (Atlantic South)"
   },
   {
    "id": "1843523000068447059",
-   "rank": 73,
+   "rank": 71,
    "score": 64,
    "account": "Building36"
   },
   {
    "id": "1843523000063559122",
-   "rank": 74,
+   "rank": 72,
    "score": 64,
    "account": "Unified Service Partners"
   },
   {
    "id": "1843523000062880444",
-   "rank": 75,
+   "rank": 73,
    "score": 64,
    "account": "TrussPoint Roofing & Exteriors"
   },
   {
-   "id": "1843523000065014027",
-   "rank": 76,
-   "score": 64,
-   "account": "Canter Power Systems"
-  },
-  {
    "id": "1843523000076440174",
-   "rank": 77,
+   "rank": 74,
    "score": 64,
    "account": "MJ Growth Partners"
   },
   {
-   "id": "1843523000068447085",
-   "rank": 78,
+   "id": "1843523000058814314",
+   "rank": 75,
    "score": 64,
-   "account": "Trades Holding Co., LLC"
+   "account": "Trivest Partners"
+  },
+  {
+   "id": "1843523000057723718",
+   "rank": 76,
+   "score": 64,
+   "account": "Rotunda Capital Partners"
   },
   {
    "id": "1843523000070667170",
-   "rank": 79,
+   "rank": 77,
    "score": 64,
    "account": "Enlightened Home Services"
   },
   {
    "id": "1843523000063307009",
-   "rank": 80,
+   "rank": 78,
    "score": 64,
    "account": "Vantage Home"
   },
   {
    "id": "1843523000057290786",
-   "rank": 81,
+   "rank": 79,
    "score": 63,
    "account": "USA Insulation"
   },
   {
-   "id": "1843523000056990341",
-   "rank": 82,
-   "score": 63,
-   "account": "Champions Group Holdings - Travis"
-  },
-  {
    "id": "1843523000070530010",
-   "rank": 83,
+   "rank": 80,
    "score": 63,
    "account": "Dixie Electric, Plumbing & Air."
   },
   {
    "id": "1843523000071545039",
-   "rank": 84,
+   "rank": 81,
    "score": 63,
    "account": "Air Repair Pros"
   },
   {
+   "id": "1843523000073180011",
+   "rank": 82,
+   "score": 63,
+   "account": "Service Lion Plumbing Heating Air Electric"
+  },
+  {
    "id": "1843523000057045487",
-   "rank": 85,
+   "rank": 83,
    "score": 63,
    "account": "Trusted Home Service Partners"
   },
   {
    "id": "1843523000057237359",
-   "rank": 86,
+   "rank": 84,
    "score": 63,
    "account": "Office Pride"
   },
   {
+   "id": "1843523000080793011",
+   "rank": 85,
+   "score": 63,
+   "account": "Lane Associates"
+  },
+  {
    "id": "1843523000075842032",
-   "rank": 87,
+   "rank": 86,
    "score": 63,
    "account": "Precision Air"
   },
   {
-   "id": "1843523000057000298",
-   "rank": 88,
-   "score": 63,
-   "account": "Elevate Franchise Brands"
-  },
-  {
    "id": "1843523000074894086",
-   "rank": 89,
+   "rank": 87,
    "score": 63,
    "account": "Nordic Energy"
   },
   {
    "id": "1843523000071063027",
-   "rank": 90,
+   "rank": 88,
    "score": 63,
    "account": "Belfor Franchise Group"
   },
   {
    "id": "1843523000058135581",
-   "rank": 91,
+   "rank": 89,
    "score": 63,
    "account": "HomeX Services Group"
   },
   {
    "id": "1843523000057711026",
-   "rank": 92,
+   "rank": 90,
    "score": 63,
    "account": "CertainPath"
   },
   {
    "id": "1843523000066105019",
-   "rank": 93,
+   "rank": 91,
    "score": 63,
    "account": "Bacon Plumbing, Heating, Air and Electric"
   },
   {
-   "id": "1843523000079137047",
-   "rank": 94,
-   "score": 63,
-   "account": "Schwickert’s Tecta America"
-  },
-  {
    "id": "1843523000078632012",
-   "rank": 95,
+   "rank": 92,
    "score": 63,
    "account": "CoolSys"
   },
   {
    "id": "1843523000078270016",
-   "rank": 96,
+   "rank": 93,
    "score": 63,
    "account": "Palmetto"
   },
   {
-   "id": "1843523000057039979",
-   "rank": 97,
+   "id": "1843523000065014027",
+   "rank": 94,
    "score": 63,
-   "account": "Schomburg Heating & Cooling"
+   "account": "Canter Power Systems"
   },
   {
    "id": "1843523000057031825",
-   "rank": 98,
+   "rank": 95,
    "score": 63,
    "account": "Alloy Roofing"
   },
   {
    "id": "1843523000063096258",
-   "rank": 99,
+   "rank": 96,
    "score": 63,
    "account": "Carden Home Improvement"
   },
   {
    "id": "1843523000057064859",
-   "rank": 100,
+   "rank": 97,
    "score": 63,
    "account": "Entegra"
+  },
+  {
+   "id": "1843523000005058025",
+   "rank": 98,
+   "score": 62,
+   "account": "Indy Roof Company"
+  },
+  {
+   "id": "1843523000057035937",
+   "rank": 99,
+   "score": 62,
+   "account": "The Boyd Group, Inc."
+  },
+  {
+   "id": "1843523000056990845",
+   "rank": 100,
+   "score": 62,
+   "account": "Any Hour Group"
   }
  ]
 }
